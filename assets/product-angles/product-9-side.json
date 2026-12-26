@@ -1,0 +1,13 @@
+{
+  "id": 9,
+  "name": "Sibernetik Şarkıcı: Hologram Idol",
+  "originalImage": "generated-products/product-9.jpg",
+  "view": "side",
+  "src": "product-angles/product-9-side.jpg",
+  "label": "Yan açı · Temsili",
+  "kind": "concept",
+  "variant": "painted",
+  "prompt": "Use case: product-mockup. Use the supplied image as the EXACT product identity reference. Create a strict LEFT SIDE PROFILE of the SAME stationary object. The camera is now 90 degrees to the object's LEFT, at eye level. For a character or bust, the nose points toward the LEFT edge of the image, only ONE eye and ONE cheek are visible, near shoulder overlapping the far shoulder: a genuine narrow side silhouette, NOT the original frontal three-quarter view. For terrain or accessories show the LEFT edge and side surfaces, not the original front facade. Keep the object in its original fixed pose and orientation; move ONLY the camera. The view MUST be clearly different from the input, NOT a mirror or crop. Preserve the exact same face/sculpt, pose, proportions, accessories, number of parts, overall geometry and pedestal of the reference; do not redesign or add objects. Center the ENTIRE product including all wings, weapons, horns and base inside a square studio photograph-style render with 10 percent clear margin on all sides. Same dark charcoal seamless studio background, soft key lighting and very subtle purple rim light. No collage, lettering, labels, logo or watermark. One coherent single product image.",
+  "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-ebb0c018-21a6-4301-b439-0b2a53078dce.png",
+  "tool": "built-in image_gen"
+}

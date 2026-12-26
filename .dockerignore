@@ -1,0 +1,12 @@
+.git
+.gitignore
+.DS_Store
+.backups
+.qa
+artifacts
+tests
+*.db
+*.db-shm
+*.db-wal
+README.md
+CATALOG-UPGRADE.md

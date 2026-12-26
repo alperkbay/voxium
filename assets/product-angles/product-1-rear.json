@@ -1,0 +1,13 @@
+{
+  "id": 1,
+  "name": "Anime Savaşçısı & Ruh Bıçağı",
+  "originalImage": "generated-products/product-1.jpg",
+  "view": "rear",
+  "src": "product-angles/product-1-rear.jpg",
+  "label": "Arka-yan açı · Temsili",
+  "kind": "concept",
+  "variant": "painted",
+  "prompt": "Use case: product-mockup. The supplied image is the identity reference ONLY, not a composition to copy. Render the SAME EXACT resin collectible from a DRAMATICALLY DIFFERENT CAMERA POSITION: REAR-LEFT THREE-QUARTER VIEW, orbit the camera 135 degrees around the stationary figure. The BACK OF THE HEAD, BACK OF THE HAIR, BACK OF THE CLOAK and REAR OF THE PEDESTAL must face the viewer. Its face and front chest MUST NOT be visible. This is a reverse-angle photograph of the same fixed statue, not a front shot. Keep the same pose, armor, long dark hair, purple cloak, purple transparent sword/energy effects and exact rocky base geometry. Do not rotate the character's head back toward the viewer, do not re-pose limbs, do not redesign, do not mirror the input. Full object and all effects visible, square image with 10 percent empty margin. Dark charcoal studio background, realistic painted resin miniature finish, soft key light and subtle purple rim light. One single product; no text or watermark.",
+  "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-33a5afe5-6527-484b-9acc-6535dfcbf7a8.png",
+  "tool": "built-in image_gen"
+}

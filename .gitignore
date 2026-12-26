@@ -1,0 +1,18 @@
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies & environment
+node_modules/
+.env
+.env.*
+
+# Local SQLite database & WAL files (production uses persistent volume)
+*.db
+*.db-shm
+*.db-wal
+
+# Local backups, QA and scratch artifacts
+.backups/
+.qa/
+artifacts/

@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "name": "Anime Savaşçısı & Ruh Bıçağı",
+    "image": "generated-products/product-1.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 2,
+    "name": "Siber Samuray: Neon Katana (Ronin 2077)",
+    "image": "generated-products/product-2.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 3,
+    "name": "Meka Kız Valkyrie (Aegis Wing)",
+    "image": "generated-products/product-3.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 4,
+    "name": "Ninja Kunoichi: Gölge Dansı",
+    "image": "generated-products/product-4.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 5,
+    "name": "Büyücü Cadı & Ruhani Familiar",
+    "image": "generated-products/product-5.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 6,
+    "name": "Ejderha Süvarisi Anime Prensesi",
+    "image": "generated-products/product-6.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 7,
+    "name": "Ruh Avcısı Okçu: Ayışığı İğnesi",
+    "image": "generated-products/product-7.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 8,
+    "name": "Demon Lord: Cehennem Muhafızı",
+    "image": "generated-products/product-8.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 9,
+    "name": "Sibernetik Şarkıcı: Hologram Idol",
+    "image": "generated-products/product-9.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 10,
+    "name": "Zaman Bekçisi: Boyutsal Gezgin",
+    "image": "generated-products/product-10.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 11,
+    "name": "Modüler Mecha Konsol Standı",
+    "image": "generated-products/product-11.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 12,
+    "name": "Zen Kedi Heykelciği (Origami Geometrik)",
+    "image": "generated-products/product-12.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 13,
+    "name": "Jett - Rüzgar Düellocusu",
+    "image": "generated-products/product-13.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 14,
+    "name": "Siberpunk Mantis Blade Suikastçısı",
+    "image": "generated-products/product-14.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 15,
+    "name": "Kratos: Savaş Tanrısı & Leviathan Baltası",
+    "image": "generated-products/product-15.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 16,
+    "name": "Retro Piksel Mecha Kulaklık Standı",
+    "image": "generated-products/product-16.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 17,
+    "name": "Ruhlar Dünyası Şövalyesi (Bonfire)",
+    "image": "generated-products/product-17.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 18,
+    "name": "Apex Robotik Kaşif (Pathfinder)",
+    "image": "generated-products/product-18.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 19,
+    "name": "Kıyamet Sonrası Çöl Gazisi (Power Armor)",
+    "image": "generated-products/product-19.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 20,
+    "name": "Portal Geçidi Companion Cube Saat",
+    "image": "generated-products/product-20.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 21,
+    "name": "Kadim Gölge Ejderhası (Lord of Abyss)",
+    "image": "generated-products/product-21.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 22,
+    "name": "Siber Kaşif Astronot Mk-IV",
+    "image": "generated-products/product-22.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 23,
+    "name": "Gözcü Mecha Titan Mk-II",
+    "image": "generated-products/product-23.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 24,
+    "name": "Yıldızlararası Ağır Zırhlı Dreadnought",
+    "image": "generated-products/product-24.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 25,
+    "name": "Kozmik Varlık: Nebulae Void Walker",
+    "image": "generated-products/product-25.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 26,
+    "name": "Buz Ejderhası: Donmuş Zirve Hükümdarı",
+    "image": "generated-products/product-26.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 27,
+    "name": "Siber Kobra Mekanik Avcı",
+    "image": "generated-products/product-27.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 28,
+    "name": "Antik Orman Muhafızı: Ağaç Devi (Treant)",
+    "image": "generated-products/product-28.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 29,
+    "name": "Buharlı Cüce Matkap Robotu",
+    "image": "generated-products/product-29.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 30,
+    "name": "Zaman Gezgini Karadelik Kapsülü",
+    "image": "generated-products/product-30.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 31,
+    "name": "Karakter Minyatürü: Muhafız Şövalye",
+    "image": "generated-products/product-31.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 32,
+    "name": "Kadim Gözcü: Eldritch Beholder",
+    "image": "generated-products/product-32.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 33,
+    "name": "Elf Orman Korucusu & Kurt Yoldaşı",
+    "image": "generated-products/product-33.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 34,
+    "name": "Cüce Demirci Şampiyonu & Savaş Çekici",
+    "image": "generated-products/product-34.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 35,
+    "name": "Nekromans Zombi Efendisi & Hortlak",
+    "image": "generated-products/product-35.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 36,
+    "name": "Gezgin Tiefling Ozan & Minyatür Arp",
+    "image": "generated-products/product-36.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 37,
+    "name": "Barbar Ork Savaş Şefi: Kanlı Balta",
+    "image": "generated-products/product-37.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 38,
+    "name": "Gölge Hırsızı: Gizli Hançerli Rogue",
+    "image": "generated-products/product-38.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 39,
+    "name": "Gök Gürültüsü Paladini: Kutsal Kalkan",
+    "image": "generated-products/product-39.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 40,
+    "name": "Zindan Sandığı Mimic: Dişli Hazine",
+    "image": "generated-products/product-40.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 41,
+    "name": "Fantastik Kale Harabesi Diorama Tabanı",
+    "image": "generated-products/product-41.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 42,
+    "name": "Kristal Mağarası & Rünik Portal Kaidesi",
+    "image": "generated-products/product-42.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 43,
+    "name": "Gotik Mezarlık & Kırık Mezar Taşları",
+    "image": "generated-products/product-43.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 44,
+    "name": "Karasal Lav Kanyonu & Volkanik Kaide",
+    "image": "generated-products/product-44.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 45,
+    "name": "Antik Tapınak Sütunları & Yıkık Kemerler",
+    "image": "generated-products/product-45.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 46,
+    "name": "Siber Şehir Sokak Köşesi & Neon Tabela",
+    "image": "generated-products/product-46.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 47,
+    "name": "Büyülü Mantar Ormanı & Peri Halkası",
+    "image": "generated-products/product-47.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 48,
+    "name": "Korsan Batığı & Mercan Kayalığı Kaidesi",
+    "image": "generated-products/product-48.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 49,
+    "name": "Taktiksel Wargame Barikat Seti",
+    "image": "generated-products/product-49.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 50,
+    "name": "Kuzey Buzulu Zirvesi & Kar Kaidesi",
+    "image": "generated-products/product-50.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 51,
+    "name": "Valkyrie Savaş Tanrıçası Portre Büstü",
+    "image": "generated-products/product-51.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 52,
+    "name": "Düşmüş Şövalye: Kararmış Zırh Büstü",
+    "image": "generated-products/product-52.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 53,
+    "name": "Iron Man Mark LXXXV Zırh Büstü",
+    "image": "fig_1793456941245_ironman.jpeg",
+    "details_json": "{}"
+  },
+  {
+    "id": 54,
+    "name": "Medusa: Yılan Saçlı Gorgon Büstü",
+    "image": "generated-products/product-54.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 55,
+    "name": "Marcus Aurelius: Stoacı Filozof Büstü",
+    "image": "generated-products/product-55.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 56,
+    "name": "Cyberpunk Geisha: Sayborg Maskesi",
+    "image": "generated-products/product-56.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 57,
+    "name": "Viking Jarl: Tek Gözlü Odin Büstü",
+    "image": "generated-products/product-57.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 58,
+    "name": "Anubis: Yeraltı Hakimi Çakal Tanrı",
+    "image": "generated-products/product-58.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 59,
+    "name": "Karanlık Lord: Miğferli Nazgûl Heykeli",
+    "image": "generated-products/product-59.jpg",
+    "details_json": "{}"
+  },
+  {
+    "id": 60,
+    "name": "Rönesans David: Glitch Yorumu Büstü",
+    "image": "generated-products/product-60.jpg",
+    "details_json": "{}"
+  }
+]

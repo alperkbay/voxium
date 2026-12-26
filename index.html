@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>Voxium | On-Demand 3D Baskı & Özel Koleksiyon Figürleri Platformu</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Üst Duyuru Çubuğu -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span><strong>Kırılma Güvencesi</strong> — Tüm narin reçine figürler özel kesim EVA köpük ambalaj ve sigortalı teslimat garantilidir.</span>
+      <div class="ann-right">
+        <a href="admin.html" class="ann-admin-link" id="annAdminBtn" hidden>Yönetici Paneli</a>
+        <button type="button" class="ann-login-link" id="annLoginBtn">Üye Girişi / Profilim</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ana Navigasyon -->
+  <header class="topbar">
+    <div class="container nav">
+      <a class="logo" href="#anasayfa" aria-label="Voxium ana sayfa">
+        VO<span class="x">X</span>IUM
+        <span class="badge-tag">STUDIO</span>
+      </a>
+
+      <button class="mobile-menu" id="menuBtn" aria-label="Menüyü aç">☰</button>
+
+      <nav id="mainNav">
+        <a class="nav-link active" href="#anasayfa">Ana Sayfa</a>
+        <a class="nav-link" href="#urunler">Katalog & Figürler</a>
+
+        <!-- KATEGORİLER HOVER DROPDOWN MENÜSÜ -->
+        <div class="nav-dropdown-wrap" id="navCategoriesWrap">
+          <a class="nav-link nav-has-dropdown" href="#kategoriler" id="navCategoriesLink" aria-expanded="false" aria-controls="navCategoriesDropdown">
+            <span>Kategoriler</span>
+            <span class="nav-caret">▾</span>
+          </a>
+          <div class="nav-dropdown-menu" id="navCategoriesDropdown">
+            <a href="#urunler" class="nav-dd-item" data-go-category="all">
+              <span class="nav-dd-thumb nav-dd-thumb-collection" aria-hidden="true">
+                <img src="assets/generated-products/product-1.jpg" alt="" loading="lazy">
+                <img src="assets/generated-products/product-13.jpg" alt="" loading="lazy">
+                <img src="assets/generated-products/product-21.jpg" alt="" loading="lazy">
+                <img src="assets/generated-products/product-54.jpg" alt="" loading="lazy">
+              </span>
+              <div class="nav-dd-info">
+                <strong>Tüm Kategoriler</strong>
+                <small>Koleksiyonun tamamını listele</small>
+              </div>
+            </a>
+            <div class="nav-dd-divider"></div>
+            <a href="#urunler" class="nav-dd-item" data-go-category="Anime">
+              <span class="nav-dd-thumb" aria-hidden="true"><img src="assets/generated-products/product-1.jpg" alt="" loading="lazy"></span>
+              <div class="nav-dd-info">
+                <strong>Anime & Manga</strong>
+                <small>Dinamik pozlar, detaylı saç & efektler</small>
+              </div>
+            </a>
+            <a href="#urunler" class="nav-dd-item" data-go-category="Gaming">
+              <span class="nav-dd-thumb" aria-hidden="true"><img src="assets/generated-products/product-13.jpg" alt="" loading="lazy"></span>
+              <div class="nav-dd-info">
+                <strong>Gaming & Pop-Kültür</strong>
+                <small>Efsanevi oyun kahramanları & aksesuarlar</small>
+              </div>
+            </a>
+            <a href="#urunler" class="nav-dd-item" data-go-category="Fantasy / Sci-Fi">
+              <span class="nav-dd-thumb" aria-hidden="true"><img src="assets/generated-products/product-21.jpg" alt="" loading="lazy"></span>
+              <div class="nav-dd-info">
+                <strong>Fantasy & Sci-Fi</strong>
+                <small>Ejderhalar, mecha savaşçılar & canavarlar</small>
+              </div>
+            </a>
+            <a href="#urunler" class="nav-dd-item" data-go-category="Tabletop Miniatures">
+              <span class="nav-dd-thumb" aria-hidden="true"><img src="assets/generated-products/product-31.jpg" alt="" loading="lazy"></span>
+              <div class="nav-dd-info">
+                <strong>Tabletop Miniatures</strong>
+                <small>28mm / 32mm D&D ve masaüstü minyatürleri</small>
+              </div>
+            </a>
+            <a href="#urunler" class="nav-dd-item" data-go-category="Diorama Accessories">
+              <span class="nav-dd-thumb" aria-hidden="true"><img src="assets/generated-products/product-42.jpg" alt="" loading="lazy"></span>
+              <div class="nav-dd-info">
+                <strong>Diorama & Kaideler</strong>
+                <small>Tematik zeminler, sergi stantları & fanuslar</small>
+              </div>
+            </a>
+            <a href="#urunler" class="nav-dd-item" data-go-category="Busts & Statues">
+              <span class="nav-dd-thumb" aria-hidden="true"><img src="assets/generated-products/product-54.jpg" alt="" loading="lazy"></span>
+              <div class="nav-dd-info">
+                <strong>Büstler & Heykeller</strong>
+                <small>1/4 ve 1/6 anatomik portre büstleri</small>
+              </div>
+            </a>
+            <div class="nav-dd-divider"></div>
+            <a href="javascript:void(0)" class="nav-dd-item nav-dd-custom-stl" data-action="open-custom-stl">
+              <span class="nav-dd-thumb" aria-hidden="true"><img src="assets/generated-products/product-3.jpg" alt="" loading="lazy"></span>
+              <div class="nav-dd-info">
+                <strong>Özel STL / Model Yükle</strong>
+                <small>Kendi 3D dosyanı yükle & anında fiyat al</small>
+              </div>
+              <span class="nav-dd-badge">On-Demand</span>
+            </a>
+          </div>
+        </div>
+
+        <a class="nav-link" href="javascript:void(0)" id="navLiveTrackerLink">Üretim Takibi</a>
+        <a class="nav-link" href="#hakkimizda">Hakkımızda</a>
+        <a class="nav-link mobile-admin-link" href="admin.html" id="mobileAdminPanelLink" hidden>Yönetici Paneli</a>
+        <button type="button" class="nav-link mobile-auth-link" id="mobileAuthLink">Üye Girişi / Profilim</button>
+        <button type="button" class="nav-link mobile-logout-link" id="mobileLogoutBtn" style="display:none;">Çıkış Yap</button>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Özel STL / Model Yükleme Üst Menü Butonu -->
+        <button type="button" class="nav-stl-btn" id="navCustomStlBtn" title="Kendi 3D Modelini Bastır">
+          <span class="stl-nav-title">Özel Baskı</span>
+        </button>
+
+        <label class="search">
+          <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="search" placeholder="Figür, karakter veya kategori ara..." aria-label="Ürün ara">
+          <button id="clearSearch" class="clear-btn" hidden title="Temizle">✕</button>
+        </label>
+        <button class="iconbtn" id="favoritesBtn" title="Favorilerim" aria-label="Favorilerim">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <span id="favCount" class="badge">0</span>
+        </button>
+        <button class="cart-btn" id="cartBtn" aria-label="Sepeti aç">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span id="cartCount">0</span>
+        </button>
+
+        <!-- ÜYE GİRİŞ / PROFİL ALANI -->
+        <div class="user-auth-area">
+          <button class="user-login-btn" id="openAuthModalBtn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Giriş Yap</span>
+          </button>
+
+          <div class="user-logged-wrap" id="userLoggedWrap" style="display:none;">
+            <button class="user-pill-btn" id="userMenuToggle" aria-label="Kullanıcı Menüsü">
+              <span class="user-avatar-mini" id="navUserAvatar">U</span>
+              <span class="user-name-mini" id="navUserName">Kullanıcı</span>
+              <span class="caret-down">▾</span>
+            </button>
+            <div class="user-dropdown-menu" id="userDropdownMenu">
+              <div class="ud-head">
+                <strong id="dropdownFullName">Kullanıcı Adı</strong>
+                <small id="dropdownEmail">kullanici@voxium.com</small>
+                <span class="user-tier-tag" id="dropdownTierTag">VIP Collector</span>
+              </div>
+              <button type="button" class="ud-link" id="navOpenProfileBtn">
+                <span>👤</span> <strong>Profilim & Siparişlerim</strong>
+              </button>
+              <button type="button" class="ud-link" id="navMyOrdersLink">
+                <span>📦</span> <span>Sipariş Geçmişi</span>
+              </button>
+              <a href="admin.html" class="ud-link ud-admin-link" id="navAdminPanelLink" hidden>
+                <span>🛡️</span> <strong>Yönetici Paneli</strong>
+              </a>
+              <button type="button" class="ud-link ud-logout" id="userLogoutBtn">
+                <span>🚪</span> <span>Çıkış Yap</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="anasayfa">
+    <!-- Hero Bölümü -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge">8K SLA REÇİNE ATÖLYESİ · ON-DEMAND</div>
+          <h1>Hayal Et,<br><span>Kusursuz Detayla</span> Gerçeğe Dönüştür.</h1>
+          <p>
+            Yüksek çözünürlüklü fotopolimer reçine 3D baskı, mikron hassasiyetinde el işçiliği ve
+            <strong>8 aşamalı şeffaf üretim takibiyle</strong> masaüstü minyatürlerden koleksiyonluk heykellere kadar
+            rafine bir atölye deneyimi.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn primary" href="#urunler">Koleksiyonu Keşfet</a>
+            <a class="btn outline" href="javascript:void(0)" id="heroTrackBtn">Siparişimi Takip Et</a>
+          </div>
+          <div class="benefits">
+            <span><strong class="bullet">·</strong> 8K Tough Reçine & Narin Parça Direnci</span>
+            <span><strong class="bullet">·</strong> 1/6'dan 28mm'e Özel Ölçeklendirme</span>
+            <span><strong class="bullet">·</strong> 8 Aşamalı Canlı Atölye Takipçisi</span>
+            <span><strong class="bullet">·</strong> %100 Kırılmasız Teslimat Garantisi</span>
+          </div>
+        </div>
+        <div class="hero-art" role="region" aria-label="Özel STL Model Yükleme İstasyonu">
+          <!-- ÖZEL STL KAPAK KARTI (MINIMAL SHOWCASE) -->
+          <div class="stl-cover-card" id="stlCoverCard" role="button" tabindex="0" aria-labelledby="coverTitle" aria-describedby="coverDescription">
+            <div class="cover-visual-wrap">
+              <span class="cover-badge-minimal">Özel 3D Baskı · 8K SLA</span>
+              <img class="cover-art-img" src="assets/generated-products/product-3.jpg" alt="Detaylı 8K reçine koleksiyon figürü" width="1024" height="1024" fetchpriority="high">
+            </div>
+            <div class="cover-content">
+              <h3 class="cover-title" id="coverTitle">Kendi 3D Modelini Bastır</h3>
+              <p class="cover-sub" id="coverDescription">STL veya OBJ dosyanı yükle; ölçek, reçine ve boyama seçenekleriyle anında fiyat al.</p>
+              <div class="cover-action-row">
+                <div class="cover-cta-pill">
+                  <span>Model Yükle &amp; Fiyat Al</span>
+                  <span class="cover-arrow" aria-hidden="true">→</span>
+                </div>
+                <span class="cover-click-hint">STL / OBJ dosyalarını sürükleyip bırakabilirsin</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrikler & Değer Önerisi (Rapor Beklentileri) -->
+    <section class="container value-strip">
+      <div class="metric-card">
+        <div class="metric-num">%75</div>
+        <div class="metric-text">
+          <strong>Hızlı Üretim Döngüsü</strong>
+          <span>Anında ölçek & finish yapılandırmasıyla sıfır bekleme süresi</span>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">8 Aşama</div>
+        <div class="metric-text">
+          <strong>Uçtan Uca Şeffaflık</strong>
+          <span>Dilimlemeden UV kürlemeye ve QC denetimine canlı takip</span>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">0 Hata</div>
+        <div class="metric-text">
+          <strong>Ölçü ve Materyal Doğruluğu</strong>
+          <span>Dijital iş emri standardizasyonuyla baskı hatası riski yok</span>
+        </div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">24/7 AI</div>
+        <div class="metric-text">
+          <strong>Yapay Zeka Destek Botu</strong>
+          <span>Ölçek karşılaştırması ve anlık sipariş durumu sorgulama</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kategoriler (Raporda Belirtilen 6 Temel Kategori) -->
+    <section class="container section" id="kategoriler">
+      <div class="section-head">
+        <div>
+          <h2>Koleksiyon Kategorileri</h2>
+          <p class="section-sub">Masaüstü rol yapma oyunlarından (TTRPG) 1/6 vitrin heykellerine kadar özenle seçilmiş
+            portföy.</p>
+        </div>
+        <button class="text-button" id="allCats">Tümünü Sıfırla / Göster →</button>
+      </div>
+
+      <div class="category-grid-full">
+        <button class="category-card" data-category="Anime">
+          <img class="cat-img" src="assets/generated-products/product-1.jpg" alt="Anime savaşçısı koleksiyon figürü" loading="lazy">
+          <div class="cat-info">
+            <span class="cat-tag">Popüler</span>
+            <strong>Anime & Manga</strong>
+            <p>Dinamik pozlar, detaylı saç ve efekt parçaları</p>
+          </div>
+        </button>
+
+        <button class="category-card" data-category="Gaming">
+          <img class="cat-img" src="assets/generated-products/product-13.jpg" alt="Jett oyun karakteri figürü" loading="lazy">
+          <div class="cat-info">
+            <span class="cat-tag">E-Spor / RPG</span>
+            <strong>Gaming & Pop-Kültür</strong>
+            <p>Efsanevi oyun kahramanları, stand ve aksesuarlar</p>
+          </div>
+        </button>
+
+        <button class="category-card" data-category="Fantasy / Sci-Fi">
+          <img class="cat-img" src="assets/generated-products/product-21.jpg" alt="Kadim gölge ejderhası heykeli" loading="lazy">
+          <div class="cat-info">
+            <span class="cat-tag">8K Reçine</span>
+            <strong>Fantasy & Sci-Fi</strong>
+            <p>Ejderhalar, mecha savaşçılar ve uzay kaşifleri</p>
+          </div>
+        </button>
+
+        <button class="category-card" data-category="Tabletop Miniatures">
+          <img class="cat-img" src="assets/generated-products/product-31.jpg" alt="Masaüstü oyunları için muhafız şövalye minyatürü" loading="lazy">
+          <div class="cat-info">
+            <span class="cat-tag">28mm / 32mm / 75mm</span>
+            <strong>Tabletop Miniatures</strong>
+            <p>D&D, Pathfinder ve Warhammer uyumlu narin minyatürler</p>
+          </div>
+        </button>
+
+        <button class="category-card" data-category="Diorama Accessories">
+          <img class="cat-img" src="assets/generated-products/product-42.jpg" alt="Kristal mağarası ve rünik portal kaidesi" loading="lazy">
+          <div class="cat-info">
+            <span class="cat-tag">Modüler</span>
+            <strong>Diorama & Kaideler</strong>
+            <p>Tematik zeminler, kalıntılar, manyetik sergi stantları</p>
+          </div>
+        </button>
+
+        <button class="category-card" data-category="Busts & Statues">
+          <img class="cat-img" src="assets/generated-products/product-54.jpg" alt="Yılan saçlı Medusa portre büstü" loading="lazy">
+          <div class="cat-info">
+            <span class="cat-tag">1/4 & 1/6 Sanat</span>
+            <strong>Büstler & Heykeller</strong>
+            <p>Yüksek çözünürlüklü yüz anatomisi ve portre büstleri</p>
+          </div>
+        </button>
+
+        <!-- ÖZEL STL / MODEL YÜKLEME KATEGORİ KARTI -->
+        <button class="category-card cat-card-custom-stl" type="button" data-action="open-custom-stl">
+          <img class="cat-img" src="assets/generated-products/product-3.jpg" alt="Foton kanatlı, detaylı reçine koleksiyon modeli" loading="lazy">
+          <div class="cat-info">
+            <span class="cat-tag cat-tag-stl">⚡ Kişiye Özel</span>
+            <strong>Özel STL / Model Yükle</strong>
+            <p>Kendi 3D tasarımını yükle, 8K reçineyle anında fiyatlandırıp üretelim</p>
+          </div>
+          <div class="cat-action-hint">
+            <span>Model Yükle & Fiyat Al →</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Ürün Kataloğu & Filtreler -->
+    <section class="container section" id="urunler">
+      <div class="catalog-toolbar">
+        <div>
+          <h2>Küratörlü Figür Kataloğu <span id="filterLabel" class="catalog-pill">Tümü</span></h2>
+          <p class="catalog-hint">Her ürün; özel ölçek, reçine cinsi, astar/boya aşaması ve kaide seçenekleriyle
+            konfigüre edilebilir.</p>
+        </div>
+        <div class="toolbar-controls">
+          <div class="select-wrapper">
+            <select id="sortSelect" aria-label="Sıralama">
+              <option value="featured">Öne Çıkanlar</option>
+              <option value="rating-desc">Puan: En Yüksekten Düşüğe</option>
+              <option value="reviews-desc">En Çok Değerlendirilen</option>
+              <option value="price-asc">Fiyat: Düşükten Yükseğe</option>
+              <option value="price-desc">Fiyat: Yüksekten Düşüğe</option>
+              <option value="name">İsim (A-Z)</option>
+            </select>
+          </div>
+          <button class="text-button" id="showAll">Tüm Filtreleri Temizle</button>
+        </div>
+      </div>
+
+      <div class="category-pills" id="categoryPills">
+        <button class="pill active" data-filter="all">Tümü (60)</button>
+        <button class="pill pill-stl-btn" type="button" data-action="open-custom-stl">Özel STL Yükle</button>
+        <button class="pill" data-filter="Anime">Anime</button>
+        <button class="pill" data-filter="Gaming">Gaming</button>
+        <button class="pill" data-filter="Fantasy / Sci-Fi">Fantasy & Sci-Fi</button>
+        <button class="pill" data-filter="Tabletop Miniatures">Tabletop (28/32mm)</button>
+        <button class="pill" data-filter="Diorama Accessories">Diorama</button>
+        <button class="pill" data-filter="Busts & Statues">Büstler</button>
+      </div>
+
+      <form class="catalog-refinements" id="catalogRefinements" aria-label="Ürün filtreleri">
+        <label>En düşük fiyat (₺)<input id="filterMinPrice" type="number" min="0" step="1" placeholder="Alt sınır"></label>
+        <label>En yüksek fiyat (₺)<input id="filterMaxPrice" type="number" min="0" step="1" placeholder="Üst sınır"></label>
+        <label>Ürün boyutu<select id="filterSize"><option value="">Tüm boyutlar</option><option value="tabletop">Tabletop / minyatür</option><option value="small">Küçük · 20 cm ve altı</option><option value="medium">Orta · 21–30 cm</option><option value="large">Büyük · 30 cm üzeri</option><option value="unknown">Ölçüsü belirtilmemiş</option></select></label>
+        <label>Boyama seçeneği<select id="filterFinish"><option value="">Tüm seçenekler</option><option value="unpainted">Boyasız / astarlı alınabilen</option><option value="handpainted">El boyaması sunulan</option></select></label>
+      </form>
+      <div class="catalog-results-line"><span id="catalogResultCount" role="status" aria-live="polite"></span><small>Fiyat filtresi modelin başlangıç fiyatını esas alır.</small></div>
+      <div class="products-grid" id="products"></div>
+      <div class="empty-state" id="empty" hidden>
+        <div class="empty-icon">🔍</div>
+        <h3>Aradığınız kriterlere uygun figür bulunamadı</h3>
+        <p>Arama terimini değiştirmeyi veya filtreleri temizlemeyi deneyin.</p>
+        <button class="btn secondary" id="resetSearchBtn">Kataloğu Sıfırla</button>
+      </div>
+    </section>
+
+    <!-- Promosyon ve Çözüm Bannerları -->
+    <section class="container promos">
+      <article class="promo" style="--img:url('assets/banner-collection.webp')">
+        <span class="promo-tag">Koleksiyon Serisi</span>
+        <h2>Kendi Masaüstü Dünyanı Yarat</h2>
+        <p>28mm ve 32mm standartlarında TTRPG masaüstü ordularını ve dioramalarını kişiselleştir.</p>
+        <button class="btn primary" data-go-category="Tabletop Miniatures">Minyatürleri İncele →</button>
+      </article>
+
+      <article class="promo" style="--img:url('assets/banner-desk.webp')">
+        <span class="promo-tag">Sanatçı İmzası</span>
+        <h2>Artisan El Boyaması Seçeneği</h2>
+        <p>Astar zımparalamasıyla vakit kaybetmeyin. Profesyonel minyatür sanatçılarımızdan sergi kalitesinde boyama
+          talep edin.</p>
+        <a class="btn outline" href="#urunler">Detayları Gör →</a>
+      </article>
+    </section>
+
+    <!-- HAKKIMIZDA & HİKAYEMİZ BÖLÜMÜ -->
+    <section class="container about-section" id="hakkimizda">
+      <div class="about-hero-card">
+        <div class="about-header-centered">
+          <span class="sub-badge">HİKAYEMİZ & VİZYONUMUZ</span>
+          <h2>Hayal Gücünü Mikron Hassasiyetinde Koleksiyon Sanatına Dönüştürüyoruz</h2>
+          <p class="about-subtitle">
+            Voxium; standart ve ruhsuz seri üretim plastik figürlerin ötesine geçerek, pop-kültür heykellerinden
+            masaüstü rol yapma minyatürlerine kadar her eseri tutkuyla işleyen yeni nesil bir 3D baskı & artisan zanaat
+            stüdyosudur.
+          </p>
+        </div>
+
+        <!-- 3'lü Değer & Felsefe Kartları -->
+        <div class="about-values-grid">
+          <div class="value-item">
+            <div class="val-icon">🔬</div>
+            <h3>20 Mikron Hassasiyet</h3>
+            <p>Monokrom 8K/12K SLA fotopolimer ışık kaynaklarıyla gözle görülemeyecek incelikte katman pürüzsüzlüğü ve
+              keskin detaylar sunuyoruz.</p>
+          </div>
+          <div class="value-item">
+            <div class="val-icon">🧪</div>
+            <h3>8K Tough Mukavemeti</h3>
+            <p>Kırılgan standart reçineler yerine darbe emici hibrit polimerler kullanarak narin uzuvları ve
+              aksesuarları kırılmaya karşı koruyoruz.</p>
+          </div>
+          <div class="value-item">
+            <div class="val-icon">🎨</div>
+            <h3>Artisan El İşçiliği</h3>
+            <p>Destek sökümünden mikro zımparalamaya, profesyonel airbrush astarından stüdyo gölgelendirmesine her figür
+              usta ellerden geçer.</p>
+          </div>
+        </div>
+
+        <!-- Kurucu Ekip Kartları -->
+        <div class="team-block">
+          <div class="team-title-wrap">
+            <span class="team-tag">VOXIUM FOUNDING TEAM</span>
+            <h3>Kurucu Ekibimiz</h3>
+            <p>
+            </p>
+          </div>
+
+          <div class="team-grid">
+            <div class="team-card">
+              <div class="team-avatar-wrap">
+                <div class="team-avatar">AK</div>
+                <span class="team-id-badge"></span>
+              </div>
+              <div class="team-info">
+                <h4>Alper Kutlubay</h4>
+                <span class="team-role"></span>
+                <p>
+                </p>
+              </div>
+            </div>
+
+            <div class="team-card">
+              <div class="team-avatar-wrap">
+                <div class="team-avatar">AB</div>
+                <span class="team-id-badge"></span>
+              </div>
+              <div class="team-info">
+                <h4>Arda Balcı</h4>
+                <span class="team-role"></span>
+                <p></p>
+              </div>
+            </div>
+
+            <div class="team-card">
+              <div class="team-avatar-wrap">
+                <div class="team-avatar">FE</div>
+                <span class="team-id-badge"></span>
+              </div>
+              <div class="team-info">
+                <h4>Furkan Enes Özmen</h4>
+                <span class="team-role"></span>
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kalite ve Güven İmzası -->
+        <div class="studio-promise-strip">
+          <div class="promise-left">
+            <span class="promise-icon">🛡️</span>
+            <div>
+              <strong>Voxium %100 Memnuniyet & Kırılmasız Teslimat Garantisi</strong>
+              <p>Özel kesim EVA köpük yataklama ve dijital QC onayıyla kargolanan her figürümüz, en ufak bir uzuv
+                hasarında ücretsiz yeniden basım garantilidir.</p>
+            </div>
+          </div>
+          <a class="btn primary small" href="#urunler">Koleksiyonu İncele →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot">
+      <div class="foot-col">
+        <a href="#anasayfa" class="foot-logo" aria-label="Voxium Ana Sayfa">VO<span class="x">X</span>IUM</a>
+        <p>On-Demand 3D Printed Collectibles &amp; Custom Miniature E-Commerce Platform.</p>
+        <p class="foot-team-note">Alper Kutlubay · Arda Balcı · Furkan Enes Özmen</p>
+      </div>
+      <div class="foot-col">
+        <h4>Hızlı Menü</h4>
+        <a href="#urunler">Katalog &amp; Figürler</a>
+        <a href="#kategoriler">Kategoriler</a>
+        <a href="javascript:void(0)" id="footerLiveTrackerLink">Canlı Üretim Takibi</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+      </div>
+      <div class="foot-col">
+        <h4>Üretim &amp; Standartlar</h4>
+        <span>8K Fotopolimer Reçine</span>
+        <span>0.02mm Katman Hassasiyeti</span>
+        <span>Güvenli EVA Köpük Kargo</span>
+        <span>Kırılma Karşıtı Değişim Garantisi</span>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <div class="container foot-bottom-inner">
+        <p class="copyright">© 2026 Voxium 3D Studio. Tüm hakları saklıdır. İzinsiz kopyalanamaz veya çoğaltılamaz.</p>
+        <div class="foot-legal-links">
+          <span>Gizlilik Politikası</span>
+          <span>·</span>
+          <span>KVKK Aydınlatma</span>
+          <span>·</span>
+          <span>Mesafeli Satış &amp; Kırılma Güvencesi</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Karartma Katmanı -->
+  <div class="overlay" id="overlay" hidden></div>
+
+  <!-- ÜRÜN KONFİGÜRATÖRÜ & ÖZELLEŞTİRME MODALI (Rapor Kapsamı) -->
+  <dialog id="configModal" class="config-modal">
+    <div class="config-modal-inner">
+      <button class="dialog-close" id="closeConfigModal" aria-label="Kapat">✕</button>
+
+      <div class="config-layout">
+        <!-- Sol: Ürün Görsel & Özellik Önizleme -->
+        <div class="config-preview">
+          <div class="preview-img-container">
+            <button type="button" class="gallery-zoom-trigger" id="cfgZoomBtn" aria-label="Ürün görselini büyüt"><img id="cfgImage" src="assets/dragon.webp" alt="Figür Önizleme"><span>Görseli büyüt ↗</span></button>
+            <div class="scale-guide-badge" id="cfgScaleTag">Ölçek: 1/8 (28 cm)</div>
+            <div class="finish-pill-badge" id="cfgFinishTag">Astar: Primed Gri</div>
+          </div>
+
+          <div class="product-gallery-thumbs" id="cfgGallery" aria-label="Ürün görselleri"></div>
+          <p class="product-image-kind" id="cfgImageType"></p>
+          <section class="product-detail-block"><h3>Ürün hakkında</h3><p id="cfgDescription"></p><dl><dt>Ürün ölçüleri / özellikleri</dt><dd id="cfgMeasurements"></dd><dt>Seçilen ölçek</dt><dd id="cfgSelectedScale"></dd></dl><small>Ölçeklerdeki boylar yaklaşık değerlerdir; ürünün kesin ölçüsü model geometrisine bağlıdır.</small></section>
+          <section class="product-detail-block"><h3>Kutu içeriği</h3><ul id="cfgBoxContents"></ul></section>
+          <div class="preview-highlights">
+            <div class="p-feature">
+              <span>🔬 Çözünürlük:</span> <strong>8K Monokrom LCD (22 µm)</strong>
+            </div>
+            <div class="p-feature">
+              <span>🛡️ Dayanıklılık:</span> <strong>Tough Resin (Kırılmaya Dirençli)</strong>
+            </div>
+            <div class="p-feature">
+              <span>⏱️ Tahmini Üretim Süresi:</span> <strong id="cfgEstTime">3-4 İş Günü</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ: İnteraktif Konfigürasyon Seçenekleri -->
+        <div class="config-form">
+          <div class="cfg-header">
+            <span class="cfg-cat" id="cfgCategory">Fantasy / Sci-Fi</span>
+            <h2 id="cfgTitle">Antik Kadim Ejderha</h2>
+            <button type="button" class="cfg-rating-pill" id="cfgRatingPill" aria-label="Ürün değerlendirmelerine git">
+              <span class="cfg-rating-stars" id="cfgHeaderStars" aria-hidden="true">☆☆☆☆☆</span>
+              <strong id="cfgHeaderAvg">Henüz puan yok</strong>
+              <span class="cfg-rating-count" id="cfgHeaderCount">(0 yorum)</span>
+              <span class="cfg-rating-jump">Yorumlara git ↓</span>
+            </button>
+            <div class="cfg-price-wrap">
+              <span class="base-lbl">Hesaplanan Anlık Tutar:</span>
+              <strong class="cfg-current-price" id="cfgCalculatedPrice">₺549,00</strong>
+            </div>
+          </div>
+          <div class="price-breakdown"><h3>Fiyatın nasıl oluşuyor?</h3><dl id="cfgPriceBreakdown" aria-live="polite"></dl><p>Kargo bedeli bu tutara dahil değildir. Seçimlerin değiştikçe fiyat güncellenir.</p></div>
+
+          <!-- Seçenek 1: Ölçek / Scale Ratios -->
+          <div class="cfg-group">
+            <label class="cfg-label">
+              <span>1. Boyut & Ölçek Oranı (Scale)</span>
+              <small class="cfg-hint">Masaüstü oyun veya vitrin sergisi için optimize oran</small>
+            </label>
+            <div class="cfg-options-grid" id="scaleOptions">
+              <button type="button" class="cfg-opt" data-type="scale" data-scale="tabletop" data-mult="0.65"
+                data-desc="32mm (Masaüstü RPG/D&D)">
+                <strong>Tabletop (32mm)</strong>
+                <small>-35% Fiyat</small>
+              </button>
+              <button type="button" class="cfg-opt" data-type="scale" data-scale="1/12" data-mult="0.85"
+                data-desc="1/12 (~15 cm)">
+                <strong>1/12 Ölçek (~15cm)</strong>
+                <small>-15% Fiyat</small>
+              </button>
+              <button type="button" class="cfg-opt selected" data-type="scale" data-scale="1/8" data-mult="1.0"
+                data-desc="1/8 (~25-28 cm)">
+                <strong>1/8 Ölçek (~28cm)</strong>
+                <small>Standart</small>
+              </button>
+              <button type="button" class="cfg-opt" data-type="scale" data-scale="1/6" data-mult="1.45"
+                data-desc="1/6 (~35 cm Büyük Heykel)">
+                <strong>1/6 Statü (~35cm)</strong>
+                <small>+45% Fiyat</small>
+              </button>
+              <button type="button" class="cfg-opt" data-type="scale" data-scale="1/4" data-mult="1.8" data-desc="1/4 (büyük ölçek)"><strong>1/4 Büyük Ölçek</strong><small>Standart 1/8'e göre +%80</small></button>
+            </div>
+          </div>
+
+          <!-- Seçenek 2: Reçine Materyali (Resin Formulation) -->
+          <div class="cfg-group">
+            <label class="cfg-label">
+              <span>2. Reçine & Malzeme Tipi</span>
+              <small class="cfg-hint">Hassas parçalar için önerilen reçine formülasyonu</small>
+            </label>
+            <div class="cfg-options-grid" id="materialOptions">
+              <button type="button" class="cfg-opt selected" data-type="mat" data-mat="8k-tough" data-cost="0">
+                <strong>8K Tough Reçine</strong>
+                <small>Yüksek mukavemet, darbe emici (Standart)</small>
+              </button>
+              <button type="button" class="cfg-opt" data-type="mat" data-mat="clear-translucent" data-cost="75">
+                <strong>Yarı Saydam / Efekt Reçinesi</strong>
+                <small>Ateş / büyü efektleri için (+₺75)</small>
+              </button>
+            </div>
+          </div>
+
+          <!-- Seçenek 3: Bitiş & Boyama Aşaması (Finish Stage) -->
+          <div class="cfg-group">
+            <label class="cfg-label">
+              <span>3. Yüzey Bitişi & Boyama (Finish)</span>
+              <small class="cfg-hint">Kendiniz mi boyamak istersiniz, yoksa sanatçımız mı tamamlasın?</small>
+            </label>
+            <div class="cfg-options-grid" id="finishOptions">
+              <button type="button" class="cfg-opt" data-type="finish" data-finish="raw" data-cost="-50">
+                <strong>Ham Kürlenmiş Reçine</strong>
+                <small>Destekleri sökülmüş, saf reçine (-₺50)</small>
+              </button>
+              <button type="button" class="cfg-opt selected" data-type="finish" data-finish="primed" data-cost="0">
+                <strong>Astarlı (Primed Grey)</strong>
+                <small>Mikro zımparalı, boyamaya hazır astar</small>
+              </button>
+              <button type="button" class="cfg-opt" data-type="finish" data-finish="handpainted" data-cost="280">
+                <strong>Artisan El Boyaması</strong>
+                <small>Stüdyo gölgelendirme & vernik (+₺280)</small>
+              </button>
+            </div>
+          </div>
+
+          <!-- Seçenek 4: Eklentiler & Çapraz Satış (Upsell & Cross-sell) -->
+          <div class="cfg-group">
+            <label class="cfg-label">
+              <span>4. Koleksiyoncu Eklentileri (Opsiyonel)</span>
+            </label>
+            <div class="cfg-addons-list">
+              <label class="addon-check">
+                <input type="checkbox" id="addonBase" data-addon-price="65">
+                <div class="addon-info">
+                  <strong>Manyetik İsimlik Kaide / Diorama Tabanı (+₺65)</strong>
+                  <span>Lazer kesim pleksi & manyetik sabitleme yuvaları</span>
+                </div>
+              </label>
+              <label class="addon-check">
+                <input type="checkbox" id="addonCase" data-addon-price="120">
+                <div class="addon-info">
+                  <strong>UV Korumalı Akrilik Toz Fanusu (+₺120)</strong>
+                  <span>Figürünüzü tozdan ve güneş solmalarından korur</span>
+                </div>
+              </label>
+              <label class="addon-check">
+                <input type="checkbox" id="addonPaintKit" data-addon-price="95">
+                <div class="addon-info">
+                  <strong>Minyatür Boya Başlangıç Seti (6 Renk + 2 Fırça) (+₺95)</strong>
+                  <span>Vallejo uyumlu akrilik hobi boyaları</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Alt Butonlar -->
+          <div class="cfg-footer">
+            <section class="purchase-info"><h3>Üretim ve teslimat</h3><p id="cfgProductionNote"></p><p id="cfgShippingNote"></p><small>Üretim süresi tahminidir; atölye planına göre teyit edilir. Kargo taşıma süresi üretim süresine dahil değildir.</small></section>
+            <div class="guarantee-box">
+              <span>🛡️ <strong>Kırılma Sigortası Dahil:</strong> Kargo esnasında oluşabilecek en ufak hasarda ücretsiz
+                yeniden basım garantisi.</span>
+            </div>
+            <button class="btn primary full large-btn" id="cfgAddToCartBtn">
+              Sepete Ekle • <span id="cfgBtnFinalPrice">₺549,00</span>
+            </button>
+            <button type="button" class="btn secondary full large-btn cfg-instant-btn" id="cfgInstantOrderBtn">
+              Hemen Sipariş Ver & Üretime Gönder
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ÜRÜN DEĞERLENDİRME & YORUMLAR BÖLÜMÜ -->
+      <section class="product-reviews-section" id="cfgReviewsSection" aria-labelledby="cfgReviewsHeading">
+        <div class="reviews-section-head">
+          <div>
+            <h3 id="cfgReviewsHeading">Müşteri Değerlendirmeleri & Yorumlar</h3>
+            <p class="reviews-section-sub">Bu figürü inceleyen ve koleksiyonuna ekleyen kullanıcıların puan ve deneyimleri.</p>
+          </div>
+          <div class="reviews-sort-wrap">
+            <label class="reviews-photo-filter">
+              <input type="checkbox" id="reviewPhotosOnlyToggle">
+              <span>📷 Sadece fotoğraflılar</span>
+            </label>
+            <label for="reviewSortSelect" class="sr-only">Yorum sıralaması</label>
+            <select id="reviewSortSelect" aria-label="Yorum sıralaması">
+              <option value="newest">En Yeni</option>
+              <option value="highest">En Yüksek Puan</option>
+              <option value="lowest">En Düşük Puan</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="reviews-top-grid">
+          <!-- Sol: Puan Özeti & Dağılım -->
+          <div class="reviews-summary-card">
+            <div class="reviews-score-main">
+              <div class="reviews-big-score" id="revAvgScore">—</div>
+              <div>
+                <div class="reviews-big-stars" id="revAvgStars" aria-hidden="true">☆☆☆☆☆</div>
+                <div class="reviews-total-text" id="revTotalCount">Henüz değerlendirme yok</div>
+              </div>
+            </div>
+            <div class="reviews-breakdown" id="revBreakdownBars" aria-label="Puan dağılımı"></div>
+          </div>
+
+          <!-- Sağ: Puan Ver & Yorum Yaz Formu -->
+          <form class="review-form-card" id="productReviewForm" novalidate>
+            <div class="review-form-head">
+              <h4 id="reviewFormTitle">Bu Ürünü Değerlendir</h4>
+              <span class="review-editing-pill" id="reviewEditingPill" hidden>Mevcut yorumunuzu güncelliyorsunuz</span>
+            </div>
+
+            <div class="review-author-bar" id="reviewAuthorBar">
+              <!-- Giriş yapmış kullanıcı bilgisi veya misafir ad alanı JS ile yönetilir -->
+            </div>
+
+            <div class="review-star-field">
+              <span class="review-field-label">Puanınız</span>
+              <div class="star-picker-row">
+                <div class="star-picker" id="reviewStarPicker" role="radiogroup" aria-label="1 ile 5 arası yıldız puanı">
+                  <button type="button" class="star-pick-btn" data-star="1" role="radio" aria-checked="false" aria-label="1 yıldız - Çok Kötü">★</button>
+                  <button type="button" class="star-pick-btn" data-star="2" role="radio" aria-checked="false" aria-label="2 yıldız - Kötü">★</button>
+                  <button type="button" class="star-pick-btn" data-star="3" role="radio" aria-checked="false" aria-label="3 yıldız - Orta">★</button>
+                  <button type="button" class="star-pick-btn" data-star="4" role="radio" aria-checked="false" aria-label="4 yıldız - İyi">★</button>
+                  <button type="button" class="star-pick-btn" data-star="5" role="radio" aria-checked="false" aria-label="5 yıldız - Mükemmel">★</button>
+                </div>
+                <span class="star-rating-label" id="reviewRatingLabel">Puan seçin</span>
+              </div>
+            </div>
+
+            <div class="review-comment-field">
+              <div class="review-comment-label-row">
+                <label for="reviewCommentInput" class="review-field-label">Yorumunuz</label>
+                <span class="review-char-count" id="reviewCharCount">0 / 1000</span>
+              </div>
+              <textarea id="reviewCommentInput" rows="3" maxlength="1000" placeholder="Baskı detayları, malzeme kalitesi, paketleme veya boyama hakkındaki görüşlerinizi paylaşın..."></textarea>
+            </div>
+
+            <div class="review-photo-field">
+              <div class="review-photo-head">
+                <span class="review-field-label">Fotoğraf Ekle <small style="font-weight:400; color:var(--text-dim);">(Opsiyonel)</small></span>
+                <span class="review-photo-hint" id="reviewPhotoCountHint">0 / 4 · Maks. 5 MB</span>
+              </div>
+              <input type="file" id="reviewPhotoInput" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
+              <div class="review-photo-dropzone" id="reviewPhotoDropzone">
+                <button type="button" class="review-photo-add-btn" id="reviewPhotoAddBtn">📷 Fotoğraf Seç veya Sürükle</button>
+                <span class="review-photo-sub">PNG, JPG, WEBP veya GIF · En fazla 4 fotoğraf</span>
+              </div>
+              <div class="review-photo-previews" id="reviewPhotoPreviews" hidden></div>
+            </div>
+
+            <div class="review-form-feedback" id="reviewFormFeedback" role="alert" hidden></div>
+
+            <div class="review-form-actions">
+              <button type="submit" class="btn primary small" id="reviewSubmitBtn">Yorumu Gönder ★</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Yorum Listesi -->
+        <div class="reviews-list" id="cfgReviewsList" aria-live="polite"></div>
+      </section>
+    </div>
+  </dialog>
+
+  <!-- Sepet Çekmecesi -->
+  <dialog id="productImageDialog" class="product-image-dialog" aria-labelledby="zoomImageTitle"><div class="zoom-dialog-head"><h2 id="zoomImageTitle">Ürün görseli</h2><button type="button" id="closeProductImage" class="iconbtn" aria-label="Görseli kapat">✕</button></div><img id="zoomProductImage" alt=""><div class="zoom-dialog-controls"><button type="button" class="btn secondary" id="previousProductImage">← Önceki</button><span id="zoomImageCounter"></span><button type="button" class="btn secondary" id="nextProductImage">Sonraki →</button></div></dialog>
+  <aside class="drawer" id="drawer" aria-label="Alışveriş sepeti" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <h2>Sipariş Sepetim</h2>
+        <span class="drawer-sub" id="drawerItemCount">0 adet figür</span>
+      </div>
+      <button id="closeDrawer" class="iconbtn" aria-label="Kapat">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="drawer-foot">
+      <div class="cart-coupon-box">
+        <div class="cart-coupon-row">
+          <input type="text" id="cartCouponInput" placeholder="Kupon kodu (örn: VOXIUM15)" maxlength="32" aria-label="Kupon kodu">
+          <button type="button" class="btn secondary small" id="applyCouponBtn">Uygula</button>
+          <button type="button" class="btn secondary small" id="removeCouponBtn" hidden>Kaldır</button>
+        </div>
+        <div class="cart-coupon-feedback" id="cartCouponFeedback" role="status" aria-live="polite" hidden></div>
+      </div>
+
+      <div class="cart-summary-lines">
+        <div class="c-line"><span>Ara Toplam:</span> <span id="cartSubtotal">₺0,00</span></div>
+        <div class="c-line discount-line" id="cartDiscountRow" hidden><span id="cartDiscountLabel">Kupon İndirimi:</span> <strong id="cartDiscountVal">−₺0,00</strong></div>
+        <div class="c-line"><span>Özel Darbe Emici Ambalaj:</span> <span class="free-text">ÜCRETSİZ</span></div>
+        <div class="c-line"><span>Kargo:</span><span>Sipariş teyidinde netleşir</span></div>
+        <div class="c-line total"><span>Toplam Tutar:</span> <strong id="cartTotal">₺0,00</strong></div>
+      </div>
+      <button class="btn primary full checkout-btn" id="checkout">
+        Siparişi Onayla & Üretime Gönder →
+      </button>
+      <small class="checkout-note">
+        Kargo bedeli gösterilen ürün tutarına dahil değildir. Siparişiniz onaylandığında otomatik üretim takip kodu oluşturulacak ve 8 aşamalı üretim kuyruğuna
+        aktarılacaktır.
+      </small>
+    </div>
+  </aside>
+
+  <!-- Özel STL / Fikir Yükleme Modalı -->
+  <dialog id="customDialog">
+    <div class="custom-dialog-inner">
+      <button class="dialog-close" id="closeCustomDialogBtn" aria-label="Kapat">✕</button>
+      <form class="custom-dialog-form" id="customStlForm">
+        <div class="cust-head">
+          <span class="sub-badge">ÖZEL 3D MODEL & STL BASKISI</span>
+          <h2>Kendi 3D Modelini Bastır</h2>
+          <p>Kendi STL / OBJ dosyanızı yükleyin veya model linkini iletin; SLA parkurumuzda mikron hassasiyetinde üretip kargolayalım.</p>
+        </div>
+
+        <!-- Dosya Yükleme / Sürükle-Bırak Alanı -->
+        <div class="stl-upload-zone" id="stlDropZone">
+          <input type="file" id="customStlFile" accept=".stl,.obj,.3mf,.step,.zip" hidden>
+          <div class="stl-upload-icon" id="stlIcon">📐</div>
+          <div class="stl-upload-text">
+            <strong id="stlFileNameDisplay">STL veya OBJ Dosyasını Sürükleyin</strong>
+            <span id="stlFileSubDisplay">veya cihazınızdan dosya seçmek için tıklayın (Maks. 150 MB)</span>
+          </div>
+          <button type="button" class="btn outline small" id="stlBrowseBtn">Dosya Seç 📁</button>
+        </div>
+
+        <div class="stl-field-grid">
+          <label>
+            <span>Adınız & Soyadınız</span>
+            <input id="customerName" required placeholder="Örn: Alper Kutlubay">
+          </label>
+
+          <label>
+            <span>E-Posta / İletişim</span>
+            <input type="email" id="customerEmail" required placeholder="ornek@voxium.com">
+          </label>
+        </div>
+
+        <div class="stl-field-grid">
+          <label>
+            <span>İstenen Ölçek</span>
+            <select id="customScale">
+              <option value="28mm" data-price="280">28mm - 32mm Minyatür (~4 cm)</option>
+              <option value="1/12" data-price="450">1/12 Ölçek (~15 cm)</option>
+              <option value="1/8" data-price="680" selected>1/8 Ölçek (~25 cm)</option>
+              <option value="1/6" data-price="980">1/6 Büyük Heykel (~35 cm)</option>
+              <option value="bust" data-price="520">1/4 Portre Büstü (~18 cm)</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Reçine Türü</span>
+            <select id="customResin">
+              <option value="8K Tough Gri Reçine" data-add="0" selected>8K Tough Gri Reçine (Standart)</option>
+              <option value="Yarı Saydam / Efekt Reçinesi" data-add="90">Yarı Saydam / Efekt Reçinesi (+₺90)</option>
+              <option value="Tough 2000 Dayanıklı Reçine" data-add="120">Tough 2000 Darbe Emici (+₺120)</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          <span>Yüzey Bitişi</span>
+          <select id="customFinish">
+            <option value="Astarlı (Primed Grey)" data-add="0" selected>Astarlı (Primed Grey) - Boyamaya Hazır</option>
+            <option value="Ham Kürlenmiş Reçine" data-add="-40">Ham Kürlenmiş (Saf Reçine) (-₺40)</option>
+            <option value="Artisan El Boyaması" data-add="280">Artisan Stüdyo El Boyaması & Vernik (+₺280)</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Tasarım Fikri / Notlar veya Model İndirme Linki</span>
+          <textarea id="designIdea"
+            placeholder="Thingiverse / Cults3D linki, özel doluluk oranı (% infill), kaide veya montaj tercihiniz..."></textarea>
+        </label>
+
+        <div class="stl-price-bar">
+          <div>
+            <span style="font-size:11.5px; color:var(--text-dim);">Tahmini Atölye Maliyeti:</span>
+            <div style="font-size:20px; font-weight:800; color:#34d399;" id="customEstimatedPrice">₺680,00</div>
+          </div>
+          <div style="font-size:11.5px; color:var(--text-muted); text-align:right;">
+            <span>SLA Dilimleme & Destek Dahil</span><br>
+            <strong style="color:var(--accent-cyan);" id="customTargetPrinter">🖨️ Phrozen Sonic Mega 8K</strong>
+          </div>
+        </div>
+
+        <button type="submit" class="btn primary full large-btn" id="sendIdea">📐 Modeli Yükle & Özel Baskı Siparişi Oluştur →</button>
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- MÜŞTERİ ÜYE GİRİŞ & KAYIT MODALI -->
+  <dialog id="userAuthModal" class="user-auth-modal">
+    <div class="user-auth-modal-card">
+      <button class="dialog-close" id="closeUserAuthModal" aria-label="Kapat">✕</button>
+
+      <div class="u-auth-head">
+        <span class="sub-badge">VOXIUM COLLECTORS CLUB</span>
+        <h2 id="uAuthTitle">Üye Girişi Yap</h2>
+        <p id="uAuthDesc">Sepetinize ürün eklemek, sipariş oluşturmak ve favorilerinizi kaydetmek için lütfen giriş
+          yapın.</p>
+      </div>
+
+      <!-- Tab Butonları: Giriş / Kayıt -->
+      <div class="u-auth-tabs">
+        <button type="button" class="u-tab-btn active" id="tabBtnLogin">Giriş Yap</button>
+        <button type="button" class="u-tab-btn" id="tabBtnRegister">Yeni Hesap Aç (Kayıt Ol)</button>
+      </div>
+
+      <!-- 1. GİRİŞ YAP FORMU -->
+      <form id="formUserLogin" class="u-auth-form">
+        <label>
+          <span>E-Posta veya Kullanıcı Adı</span>
+          <input type="text" id="uLoginEmail" required placeholder="ornek@voxium.com">
+        </label>
+
+        <label>
+          <span>Parolanız</span>
+          <input type="password" id="uLoginPassword" required placeholder="••••••••">
+        </label>
+
+        <div id="uLoginError" class="auth-error-msg" hidden></div>
+
+        <button type="submit" class="btn primary full large-btn">Giriş Yap →</button>
+      </form>
+
+      <!-- 2. KAYIT OL FORMU (Başlangıçta gizli) -->
+      <form id="formUserRegister" class="u-auth-form" style="display:none;">
+        <label>
+          <span>Adınız ve Soyadınız</span>
+          <input type="text" id="uRegName" required placeholder="Örn: Deniz Aydın">
+        </label>
+
+        <label>
+          <span>E-Posta Adresiniz</span>
+          <input type="email" id="uRegEmail" required placeholder="deniz@ornek.com">
+        </label>
+
+        <label>
+          <span>Güvenli Parola Oluşturun</span>
+          <input type="password" id="uRegPassword" required placeholder="En az 6 karakter">
+        </label>
+
+        <label>
+          <span>Favori Koleksiyon Alanınız</span>
+          <select id="uRegInterest">
+            <option value="Fantasy & TTRPG">Tabletop & D&D Minyatürleri (28/32mm)</option>
+            <option value="Anime & Manga">Anime & Manga Heykelleri</option>
+            <option value="Gaming">Gaming & Mecha Karakterleri</option>
+            <option value="Busts">Artisan Portre Büstleri</option>
+          </select>
+        </label>
+
+        <div id="uRegError" class="auth-error-msg" hidden></div>
+
+        <button type="submit" class="btn primary full large-btn">Hesap Oluştur ve Başla 🎉</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- MÜŞTERİ PROFİL & SİPARİŞ GEÇMİŞİ & CANLI TAKİP MODALI -->
+  <dialog id="userProfileModal" class="user-profile-modal">
+    <div class="user-profile-modal-inner">
+      <button class="dialog-close" id="closeUserProfileModal" aria-label="Kapat">✕</button>
+
+      <!-- Profil Üst Kartı -->
+      <div class="profile-header-card">
+        <div class="profile-user-left">
+          <div class="p-avatar-large" id="profileModalAvatar">U</div>
+          <div class="p-user-meta">
+            <div class="p-name-badge-row">
+              <h2 id="profileModalFullName">Kullanıcı</h2>
+              <span class="user-tier-tag">Koleksiyoner</span>
+            </div>
+            <p id="profileModalEmail">eposta@ornek.com</p>
+            <div class="p-tags-row">
+              <span class="p-pill">🛡️ Kırılma Sigortalı Üye</span>
+              <span class="p-pill">⭐ %100 Orijinal 8K Baskı</span>
+              <span class="p-pill" id="profileModalInterest">Özel Koleksiyon</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-header-actions">
+          <a href="admin.html" class="profile-header-admin-btn" id="profileAdminPanelBtn" hidden title="Atölye & Yönetici Paneline Git">
+            <span>🛡️</span> <span>Yönetici Paneli</span>
+          </a>
+          <button type="button" class="profile-header-logout-btn" id="headerProfileLogoutBtn"
+            title="Hesaptan Çıkış Yap">
+            <span>🚪</span> <span>Çıkış Yap</span>
+          </button>
+        </div>
+
+        <div class="profile-stats-group">
+          <div class="profile-stat-box">
+            <div class="stat-num" id="profileTotalOrdersCount">0</div>
+            <div class="stat-lbl">Toplam Siparişim</div>
+          </div>
+          <div class="profile-stat-box">
+            <div class="stat-num" id="profileActiveOrdersCount" style="color:var(--accent-cyan)">0</div>
+            <div class="stat-lbl">Üretim Hattında</div>
+          </div>
+          <div class="profile-stat-box">
+            <div class="stat-num" id="profileDeliveredOrdersCount" style="color:var(--accent-emerald)">0</div>
+            <div class="stat-lbl">Teslim Edilen</div>
+          </div>
+          <div class="profile-stat-box">
+            <div class="stat-num" id="profileTotalSpentVal" style="color:#facc15">₺0</div>
+            <div class="stat-lbl">Toplam Harcama</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profil Navigasyon Sekmeleri -->
+      <div class="profile-tabs-nav">
+        <button type="button" class="p-tab-btn active" data-ptab="live-tracker">
+          <span class="pt-icon">⚡</span> Canlı Üretim Takibi (8 Aşama)
+        </button>
+        <button type="button" class="p-tab-btn" data-ptab="order-history">
+          <span class="pt-icon">📋</span> Sipariş Geçmişim & Alınan Ürünler (<span id="pHistoryBadge">0</span>)
+        </button>
+        <button type="button" class="p-tab-btn" data-ptab="account-info">
+          <span class="pt-icon">⚙️</span> Hesap & Tercihler
+        </button>
+      </div>
+
+      <!-- SEKME İÇERİKLERİ -->
+      <div class="profile-tab-contents">
+        <!-- 1. CANLI SİPARİŞ TAKİBİ SEKMESİ -->
+        <div class="p-tab-pane active" id="ptab-live-tracker">
+          <div class="live-tracker-selector-bar" id="profileTrackerSelectorBar" style="display:none;">
+            <span>İzlenen Sipariş Seçimi:</span>
+            <div class="tracker-order-chips" id="profileTrackerChips"></div>
+          </div>
+
+          <div class="live-tracker-panel-card">
+            <div class="lt-head">
+              <div class="lt-title-group">
+                <span class="id-label">CANLI İZLENEN SİPARİŞ:</span>
+                <span class="id-val" id="pLiveOrderId">-</span>
+              </div>
+              <div class="order-status-badge" id="pLiveStatusBadge">
+                <span class="pulse-dot"></span> <span id="pLiveStageTitle">Sipariş Durumu</span>
+              </div>
+            </div>
+
+            <div class="lt-item-info">
+              <h3 id="pLiveItemName">Aktif Sipariş</h3>
+              <p id="pLiveItemSpecs">Sipariş detayları</p>
+            </div>
+
+            <!-- 8 Aşamalı Mini Timeline -->
+            <div class="profile-stages-timeline" id="profileStagesTimeline">
+              <!-- JS Dinamik Doldurur -->
+            </div>
+
+            <!-- Canlı Aşama Teknik Detayları -->
+            <div class="profile-stage-detail-box">
+              <div class="detail-header">
+                <div class="icon-circle" id="pStageIcon">🧪</div>
+                <div>
+                  <h4 id="pStageTitle">Aşama 4: IPA Yıkama & UV Fırınlama</h4>
+                  <p id="pStageDesc">Fotopolimer baskı sonrası parça %99.9 saflıkta çift kademeli izopropil alkol
+                    banyosunda artık reçineden arındırıldı ve 405nm UV fırınında moleküler sertleşmeye alındı.</p>
+                </div>
+              </div>
+              <div class="detail-specs-grid">
+                <div class="spec-item">
+                  <span class="lbl">Atanan Yazıcı İstasyonu</span>
+                  <strong class="val" id="pPrinterVal">Elegoo Saturn 4 Ultra #01</strong>
+                </div>
+                <div class="spec-item">
+                  <span class="lbl">Reçine Partisi & Rengi</span>
+                  <strong class="val" id="pResinVal">Siraya Tech Fast 8K (Navy Grey)</strong>
+                </div>
+                <div class="spec-item">
+                  <span class="lbl">Tahmini Teslimat</span>
+                  <strong class="val" id="pEtaVal">3-4 İş Günü</strong>
+                </div>
+                <div class="spec-item">
+                  <span class="lbl">QC Kalite Muayenesi</span>
+                  <strong class="val status-ok" id="pQcVal">Tough Uzuv Direnci Onaylandı ✓</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. SİPARİŞ GEÇMİŞİ SEKMESİ -->
+        <div class="p-tab-pane" id="ptab-order-history">
+          <div class="history-intro-bar">
+            <div>
+              <h3 style="font-size:16px; font-weight:800; color:#fff; margin-bottom:2px;">Geçmiş Siparişleriniz &
+                Detaylı Ürün Dağılımı</h3>
+              <p style="font-size:12px; color:var(--text-muted); margin:0;">Her siparişte satın alınan figürlerin mikron
+                ölçekleri, el boyama bitişleri ve atölye üretim biletleri.</p>
+            </div>
+          </div>
+          <div class="order-history-list" id="profileOrderHistoryList">
+            <!-- JS Dinamik Doldurur -->
+          </div>
+        </div>
+
+        <!-- 3. HESAP DETAYLARI SEKMESİ -->
+        <div class="p-tab-pane" id="ptab-account-info">
+          <div class="account-details-grid">
+            <div class="account-card-box">
+              <h4>Kişisel Bilgilerim</h4>
+              <div class="acc-row"><span>Ad Soyad:</span> <strong id="accNameVal">Kullanıcı</strong></div>
+              <div class="acc-row"><span>E-Posta:</span> <strong id="accEmailVal">eposta@ornek.com</strong></div>
+              <div class="acc-row"><span>Koleksiyon Tercihi:</span> <strong id="accInterestVal">Özel Koleksiyon</strong>
+              </div>
+              <div class="acc-row"><span>Üyelik Durumu:</span> <strong style="color:var(--accent-emerald)">Aktif
+                  Collector Kulüp Üyesi ✓</strong></div>
+            </div>
+
+            <div class="account-card-box">
+              <h4>Kargo & Güvenlik Güvencesi</h4>
+              <p style="font-size:12.5px; color:var(--text-muted); line-height:1.6;">
+                Tüm siparişleriniz Voxium kırılma sigortası kapsamındadır. Hassas uzuvlar CNC kesimli darbe emici EVA
+                köpük kutularda gönderilir.
+              </p>
+              <div style="margin-top:16px;">
+                <button type="button" class="btn secondary small" id="profileLogoutBtn">
+                  🚪 Bu Cihazdan Çıkış Yap
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SİPARİŞ DETAY / DİJİTAL İŞ BİLETİ VE FATURA MODALI -->
+  <dialog id="orderInvoiceDialog" class="order-invoice-modal">
+    <div class="order-invoice-inner">
+      <button class="dialog-close" id="closeInvoiceModal" aria-label="Kapat">✕</button>
+      <div id="invoiceModalContent">
+        <!-- JS Dinamik Doldurur -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SİPARİŞ TEŞEKKÜR & ONAY BİLDİRİMİ -->
+  <dialog id="thankYouModal" class="thank-you-modal">
+    <div class="thank-you-card">
+      <button class="dialog-close" id="closeThankYouModal" aria-label="Kapat">✕</button>
+      <div class="ty-icon">🎉</div>
+      <span class="sub-badge" style="background:rgba(52, 211, 153, 0.15); color:#34d399; border-color:rgba(52, 211, 153, 0.3);">SİPARİŞİNİZ ONAYLANDI</span>
+      <h3 id="tyCustomerTitle">Teşekkür Ederiz!</h3>
+      <p id="tyMessage">Siparişiniz başarıyla alındı ve atölyemizde 3D baskı kuyruğuna aktarıldı.</p>
+
+      <div class="ty-order-box">
+        <div class="ty-row">
+          <span>Sipariş Numarası:</span>
+          <strong id="tyOrderCode" style="color:#d8b580;">#VX-XXXX</strong>
+        </div>
+        <div class="ty-row">
+          <span>Atanan 3D Yazıcı:</span>
+          <strong id="tyPrinterName" style="color:var(--accent-cyan);">Elegoo Saturn 4 Ultra</strong>
+        </div>
+        <div class="ty-row">
+          <span>Tahmini Teslim:</span>
+          <strong id="tyEta" style="color:var(--emerald);">3-4 İş Günü</strong>
+        </div>
+      </div>
+
+      <div class="ty-actions">
+        <button type="button" class="btn primary small" id="tyViewOrdersBtn">Siparişimi İncele 📋</button>
+        <button type="button" class="btn secondary small" id="tyContinueShoppingBtn">Alışverişe Devam Et →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- VOXIUM AI MÜŞTERİ DESTEK BOTU (Rapor Kapsamı) -->
+  <div class="ai-chat-widget" id="aiChatWidget">
+    <button class="ai-chat-toggle" id="aiChatToggle" aria-label="Voxium Destek Asistanını Aç">
+      <div class="ai-avatar-icon" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div class="ai-toggle-text">
+        <span class="ai-title">Stüdyo Asistanı</span>
+        <span class="ai-status">Sipariş & Teknik Destek</span>
+      </div>
+      <div class="ai-unread-badge" id="aiUnreadBadge">1</div>
+    </button>
+
+    <div class="ai-chat-window" id="aiChatWindow">
+      <div class="ai-window-header">
+        <div class="ai-wh-left">
+          <div class="ai-wh-avatar" aria-hidden="true">V</div>
+          <div>
+            <strong>Voxium Asistan</strong>
+            <span class="live-pill"><span class="dot-green"></span> 3D Baskı & Sipariş Uzmanı</span>
+          </div>
+        </div>
+        <div style="display:flex; align-items:center; gap:6px;">
+          <button class="ai-wh-btn" id="aiClearChat" title="Sohbeti Temizle" aria-label="Sohbeti Temizle">🗑️</button>
+          <button class="ai-wh-close" id="aiCloseChat" aria-label="Sohbeti Kapat">✕</button>
+        </div>
+      </div>
+
+      <div class="ai-messages" id="aiMessages">
+        <div class="ai-msg bot">
+          <div class="msg-bubble" id="aiWelcomeBubble">
+            Merhaba! Ben Voxium Yapay Zeka Asistanıyım. 🎨
+            Siparişinizin üretim aşaması, reçine dayanıklılığı, ölçekler (1/6, 1/12, 28mm) veya kendi 3D modelinizi bastırma hakkında bana her şeyi sorabilirsiniz.
+          </div>
+        </div>
+      </div>
+
+      <!-- Hızlı Soru Butonları -->
+      <div class="ai-quick-prompts" id="aiQuickPrompts">
+        <button class="q-chip" data-ask="Siparişim nerede?">📦 Siparişim nerede?</button>
+        <button class="q-chip" data-ask="Kendi 3D modelimi nasıl bastırırım?">📐 Kendi modelimi bastır</button>
+        <button class="q-chip" data-ask="Kargoda kırılma garantisi var mı?">🛡️ Kırılma garantisi</button>
+        <button class="q-chip" data-ask="1/6, 1/8 ve 28mm ölçek farkları neler?">📏 Ölçek rehberi</button>
+        <button class="q-chip" data-ask="Hangi reçine türlerini kullanıyorsunuz?">🔬 Reçine türleri</button>
+      </div>
+
+      <div class="ai-input-bar">
+        <input type="text" id="aiInput" placeholder="Soru sorun veya sipariş kodunuzu yazın...">
+        <button id="aiSendBtn" aria-label="Gönder">➤</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Bildirimleri -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="productsData.js"></script>
+  <script src="product-gallery.js"></script>
+  <script src="catalog.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,13 @@
+{
+  "id": 58,
+  "name": "Anubis: Yeraltı Hakimi Çakal Tanrı",
+  "originalImage": "generated-products/product-58.jpg",
+  "view": "unpainted",
+  "src": "product-angles/product-58-unpainted.jpg",
+  "label": "Boyasız reçine · Temsili",
+  "kind": "concept",
+  "variant": "unpainted",
+  "prompt": "Use case: product-mockup. Use the supplied image as the EXACT product identity reference. Change ONLY the surface finish to show the SAME EXACT collectible as an UNPAINTED physical 3D-PRINTED RESIN model. Keep the original camera angle, fixed pose, exact facial sculpt, all clothing geometry, effects, props and pedestal. Every part including hair, skin, armor, effects and base must be one consistent neutral light-gray resin material: NO skin tones, no paint, no colored glow, no gold or metallic colors, no colored transparent parts, no colored eyes. Preserve all sculpted details in realistic monochrome gray resin with soft shadows and subtle resin texture. It is a physical unpainted model, not a sketch, not a grayscale conversion of the colored photo, and not a new character. Preserve the exact same face/sculpt, pose, proportions, accessories, number of parts, overall geometry and pedestal of the reference; do not redesign or add objects. Center the ENTIRE product including all wings, weapons, horns and base inside a square studio photograph-style render with 10 percent clear margin on all sides. Same dark charcoal seamless studio background, soft key lighting and very subtle purple rim light. No collage, lettering, labels, logo or watermark. One coherent single product image.",
+  "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-e8fb4a49-e34b-4163-b828-a850ca1c71c5.png",
+  "tool": "built-in image_gen"
+}

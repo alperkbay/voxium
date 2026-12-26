@@ -1,0 +1,23 @@
+[
+  {
+    "id": 22,
+    "view": "side",
+    "reason": "Original already shows a side profile; generated side is too similar. Generate a clearly FRONTAL view of the same fixed astronaut instead and label it Ön açı · Temsili.",
+    "resolved": true,
+    "resolutionAsset": "product-angles/product-22-side-v2.jpg"
+  },
+  {
+    "id": 25,
+    "view": "side",
+    "reason": "Side concept too similar to reference. Generate a clearly elevated opposite-side view with distinct foreshortening of the nebula figure and its rings.",
+    "resolved": true,
+    "resolutionAsset": "product-angles/product-25-side-v2.jpg"
+  },
+  {
+    "id": 26,
+    "view": "side",
+    "reason": "Side concept too similar to reference. Generate a clearly FRONTAL low-eye-level view of the fixed ice dragon with its head and wings seen from the front, not the original three-quarter composition.",
+    "resolved": true,
+    "resolutionAsset": "product-angles/product-26-side-v2.jpg"
+  }
+]

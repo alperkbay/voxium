@@ -1,0 +1,13 @@
+{
+  "id": 26,
+  "name": "Buz Ejderhası: Donmuş Zirve Hükümdarı",
+  "originalImage": "generated-products/product-26.jpg",
+  "view": "side",
+  "src": "product-angles/product-26-side-v2.jpg",
+  "label": "Karşı çapraz açı · Temsili",
+  "kind": "concept",
+  "variant": "painted",
+  "prompt": "Use case: product-mockup. The input is the exact identity reference of this same physical collectible. Render a FRONTAL low-eye-level view of the fixed ice dragon: camera faces the dragon's chest and head, with both eyes/horns and the fronts of its two spread wings visible. This must have an obviously different frontal silhouette from the input three-quarter side profile. Move the CAMERA, do not turn just the dragon's head or repose the dragon. Preserve its icy breath, exact wing shapes, horns, claws and frozen base. Preserve the same painted resin finish, exact sculpt, colors, body proportions, pose, props and pedestal. Keep the full model and all parts in a square image with 10 percent empty margin, dark charcoal seamless studio background, soft key light and subtle purple rim light. No text, logo, watermark, collage or horizontal mirroring.",
+  "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-16a47d5d-3d67-4c13-b1cd-6176efe37d77.png",
+  "tool": "built-in image_gen"
+}

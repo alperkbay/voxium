@@ -1,0 +1,14 @@
+{
+  "productsCompleted": 59,
+  "additionalImages": 177,
+  "viewsPerCompletedProduct": 4,
+  "blockedProducts": [
+    {
+      "id": 53,
+      "name": "Iron Man Mark LXXXV Zırh Büstü",
+      "reason": "Image generation output moderation blocked all three requested views; original photo preserved."
+    }
+  ],
+  "mode": "built-in image_gen",
+  "allSuccessfulViewsReviewed": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": 25,
+  "name": "Kozmik Varlık: Nebulae Void Walker",
+  "originalImage": "generated-products/product-25.jpg",
+  "view": "side",
+  "src": "product-angles/product-25-side-v2.jpg",
+  "label": "Üst çapraz açı · Temsili",
+  "kind": "concept",
+  "variant": "painted",
+  "prompt": "Use case: product-mockup. The input is the exact identity reference of this same physical collectible. Render a HIGH-ANGLE OPPOSITE-SIDE view: move the camera above the figure at a 50-degree downward angle and 110 degrees around from the reference. The top surface of the pedestal must be visibly elliptical and seen from above; the six-armed translucent nebula figure and its spiral rings must be strongly foreshortened in this distinctly elevated view. Preserve its exact arm count and ring geometry. DO NOT reproduce the original eye-level composition. Preserve the same painted resin finish, exact sculpt, colors, body proportions, pose, props and pedestal. Keep the full model and all parts in a square image with 10 percent empty margin, dark charcoal seamless studio background, soft key light and subtle purple rim light. No text, logo, watermark, collage or horizontal mirroring.",
+  "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-1dd3f679-dbd2-4d39-85ab-421d3515842e.png",
+  "tool": "built-in image_gen"
+}

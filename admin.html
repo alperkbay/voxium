@@ -1,0 +1,1342 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>Voxium Studio — Atölye & E-Ticaret Yönetici Paneli</title>
+  <link rel="stylesheet" href="admin.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- GÜVENLİK & GİRİŞ KAPISI (AUTHENTICATION GATE) -->
+  <div class="auth-gate-overlay" id="authGate">
+    <div class="auth-card">
+      <div class="auth-head">
+        <div class="auth-logo">
+          V<span>O</span><span class="x">X</span>IUM
+        </div>
+        <span class="auth-tag">YÖNETİCİ DOĞRULAMA</span>
+        <h2>Atölye Yönetici Girişi</h2>
+        <p>Bu panel yalnızca yetkili kurucu ekip üyelerinin erişimine açıktır.</p>
+      </div>
+
+      <form id="adminLoginForm" class="auth-form">
+        <label>
+          <span>Kullanıcı Adı veya E-posta</span>
+          <input type="text" id="loginUsername" required placeholder="Kullanıcı adı">
+        </label>
+
+        <label>
+          <span>Güvenlik Parolası</span>
+          <input type="password" id="loginPassword" required placeholder="Parola">
+        </label>
+
+        <div id="authErrorMsg" class="auth-error" hidden></div>
+
+        <button type="submit" class="btn primary full large-btn" id="loginSubmitBtn">
+          Güvenli Giriş Yap 🔐
+        </button>
+      </form>
+
+      <div class="auth-foot">
+        <a href="index.html" class="auth-back-link">← Voxium Mağazasına Geri Dön</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-layout" id="adminApp" style="display:none;">
+    <!-- Sol Sidebar Menü -->
+    <aside class="admin-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          V<span>O</span><span class="x">X</span>IUM
+        </a>
+        <span class="admin-pill">ADMIN HUB</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-tab="dashboard">
+          <span class="nav-icon">📊</span>
+          <span>Genel Bakış & Metrikler</span>
+        </button>
+
+        <button class="nav-item" data-tab="orders">
+          <span class="nav-icon">📦</span>
+          <span>Sipariş Yönetimi</span>
+          <span class="nav-badge" id="orderBadgeCount">0</span>
+        </button>
+
+        <button class="nav-item" data-tab="kanban">
+          <span class="nav-icon">⚙️</span>
+          <span>8 Aşamalı Üretim Hattı</span>
+        </button>
+
+        <button class="nav-item" data-tab="printers">
+          <span class="nav-icon">🖨️</span>
+          <span>Yazıcı Çiftliği & Reçine</span>
+        </button>
+
+        <button class="nav-item" data-tab="products">
+          <span class="nav-icon">🎨</span>
+          <span>Ürün & Katalog Yönetimi</span>
+        </button>
+
+        <button class="nav-item" data-tab="stock">
+          <span class="nav-icon">📋</span>
+          <span>Stok Takibi</span>
+          <span class="nav-badge stock-alert-badge" id="stockAlertBadge" hidden>0</span>
+        </button>
+
+        <button class="nav-item" data-tab="qc-breakage">
+          <span class="nav-icon">🔬</span>
+          <span>QC & Kırılma Günlüğü</span>
+        </button>
+
+        <button class="nav-item" data-tab="reviews">
+          <span class="nav-icon">⭐</span>
+          <span>Yorum & Puanlar</span>
+          <span class="nav-badge" id="reviewBadgeCount">0</span>
+        </button>
+
+        <button class="nav-item" data-tab="customers">
+          <span class="nav-icon">👥</span>
+          <span>Müşteriler & Ekip</span>
+          <span class="nav-badge" id="customerBadgeCount">0</span>
+        </button>
+
+        <button class="nav-item" data-tab="coupons">
+          <span class="nav-icon">🎟️</span>
+          <span>Kupon & İndirimler</span>
+          <span class="nav-badge" id="couponBadgeCount">0</span>
+        </button>
+
+        <button class="nav-item" data-tab="database">
+          <span class="nav-icon">🗄️</span>
+          <span>SQLite Veritabanı</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="admin-profile">
+          <div class="profile-avatar" id="activeUserAvatar">AK</div>
+          <div class="profile-info">
+            <strong id="activeUserName">Alper Kutlubay</strong>
+            <small id="activeUserRole">Atölye Direktörü</small>
+          </div>
+        </div>
+        <div class="footer-btn-group">
+          <a href="index.html" class="btn-store-return">
+            <span>🏪 Mağaza</span>
+            <span>↗</span>
+          </a>
+          <button type="button" class="btn-logout" id="logoutBtn" title="Oturumu Kapat">
+            <span>🚪 Çıkış</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Sağ Ana İçerik -->
+    <main class="admin-main">
+      <!-- Üst Bar -->
+      <header class="admin-topbar">
+        <div class="topbar-left">
+          <button class="mobile-toggle" id="adminMenuToggle">☰</button>
+          <div>
+            <h1 id="pageTitle">Atölye Kontrol Merkezi</h1>
+            <span class="breadcrumb" id="pageBreadcrumb">Yönetim Paneli / Genel Bakış</span>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <!-- Canlı Bildirim Merkezi -->
+          <div class="admin-notif-wrap" id="adminNotifWrap">
+            <button type="button" class="admin-notif-btn" id="adminNotifBtn" aria-label="Bildirimleri aç" title="Canlı Bildirim Merkezi">
+              <span>🔔</span>
+              <span class="admin-notif-badge" id="adminNotifBadge" hidden>0</span>
+            </button>
+            <div class="admin-notif-panel" id="adminNotifPanel" hidden>
+              <div class="admin-notif-head">
+                <strong>🔔 Canlı Bildirimler</strong>
+                <button type="button" class="text-link" id="markAllNotifsReadBtn" style="font-size:11.5px;">Tümünü Okundu İşaretle</button>
+              </div>
+              <div class="admin-notif-list" id="adminNotifList">
+                <div class="admin-notif-empty">Bildirimler yükleniyor...</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="server-time">
+            <span class="live-pulse"></span>
+            <span id="currentTime">--:--:--</span>
+          </div>
+          <button class="btn primary small" id="openNewOrderModal">+ Yeni İş Emri Gir</button>
+          <button class="btn secondary small" id="resetDemoDataBtn" title="Demo Verilerini Varsayılana Sıfırla">Sıfırla
+            ↺</button>
+        </div>
+      </header>
+
+      <!-- SEKMELER (TABLER) -->
+      <div class="tab-contents">
+
+        <!-- 1. GENEL BAKIŞ (DASHBOARD) -->
+        <section class="tab-pane active" id="pane-dashboard">
+          <!-- KPI Kartları -->
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-icon">💰</div>
+              <div class="kpi-content">
+                <span class="kpi-label">Toplam Satış Cirosu</span>
+                <strong class="kpi-value" id="kpiRevenue">₺0,00</strong>
+                <span class="kpi-sub positive" id="kpiRevenueSub">Ort. sipariş: ₺0,00</span>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-icon" style="color: #38bdf8; background: rgba(56, 189, 248, 0.15)">⚡</div>
+              <div class="kpi-content">
+                <span class="kpi-label">Aktif Üretimdeki Parçalar</span>
+                <strong class="kpi-value" id="kpiActivePrints">0</strong>
+                <span class="kpi-sub" id="kpiActiveSub">0 tamamlandı · 8 aşamalı hat</span>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-icon" style="color: #10b981; background: rgba(16, 185, 129, 0.15)">🛡️</div>
+              <div class="kpi-content">
+                <span class="kpi-label">QC İlk Baskı Başarısı</span>
+                <strong class="kpi-value" id="kpiQcValue">%100</strong>
+                <span class="kpi-sub positive" id="kpiQcSub">0 kırılma / hata kaydı</span>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-icon" style="color: #f59e0b; background: rgba(245, 158, 11, 0.15)">🧪</div>
+              <div class="kpi-content">
+                <span class="kpi-label">Reçine Stok Durumu</span>
+                <strong class="kpi-value" id="kpiResinStatus">0.0 kg</strong>
+                <span class="kpi-sub" id="kpiResinSub">Aktif reçine envanteri</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CANLI SATIŞ & PERFORMANS GRAFİKLERİ -->
+          <div class="analytics-grid">
+            <div class="panel-box">
+              <div class="box-head">
+                <div>
+                  <h3>📈 Son 7 Günlük Ciro & Sipariş Trendi</h3>
+                  <p class="box-sub">Gerçek veritabanı kayıtlarından anlık hesaplanır</p>
+                </div>
+                <strong class="analytics-highlight-val" id="analyticsWeekTotal">₺0,00</strong>
+              </div>
+              <div class="analytics-chart-wrap" id="analyticsRevenueChart"></div>
+              <div class="analytics-mini-stats" id="analyticsMiniStats"></div>
+            </div>
+
+            <div class="panel-box">
+              <div class="box-head">
+                <div>
+                  <h3>🏆 Kategori Performansı & En Yüksek Puanlılar</h3>
+                  <p class="box-sub">Satış dağılımı ve müşteri puan liderleri</p>
+                </div>
+                <button class="text-link" data-go-tab="reviews">Yorumlar →</button>
+              </div>
+              <div class="analytics-cat-bars" id="analyticsCategoryBars"></div>
+              <div class="analytics-top-rated" id="analyticsTopRated"></div>
+            </div>
+          </div>
+
+          <!-- Canlı Durum & Özet Tabloları -->
+          <div class="dash-grid-split">
+            <div class="panel-box">
+              <div class="box-head">
+                <h3>Son Gelen Siparişler</h3>
+                <button class="text-link" data-go-tab="orders">Tümünü Gör →</button>
+              </div>
+              <div class="table-responsive">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Sipariş No</th>
+                      <th>Figür</th>
+                      <th>Aşama</th>
+                      <th>Atanan Yazıcı</th>
+                      <th>İşlem</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dashOrdersTable">
+                    <!-- JS Doldurur -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="panel-box">
+              <div class="box-head">
+                <h3>Yazıcı Çiftliği Yük Oranı</h3>
+                <div style="display:flex; gap:10px; align-items:center;">
+                  <button class="btn primary small" id="openAddPrinterModalDash" style="padding:4px 10px; font-size:11px;">+ Yeni Yazıcı Ekle</button>
+                  <button class="text-link" data-go-tab="printers">Detaylar →</button>
+                </div>
+              </div>
+              <div class="farm-quick-status" id="dashFarmStatus">
+                <!-- JS Doldurur -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. SİPARİŞ YÖNETİMİ -->
+        <section class="tab-pane" id="pane-orders">
+          <div class="pane-header">
+            <div>
+              <h2>Müşteri Siparişleri & Üretim Biletleri</h2>
+              <p>Müşterilerin oluşturduğu siparişleri inceleyin, aşamaları manuel veya otomatik ilerletin.</p>
+            </div>
+            <div class="filter-controls">
+              <input type="text" id="orderSearchInput" class="admin-input"
+                placeholder="Sipariş No, Müşteri veya Figür ara...">
+              <select id="orderStageFilter" class="admin-select">
+                <option value="all">Tüm Aşamalar</option>
+                <option value="1">1. Dosya & Dilimleme</option>
+                <option value="2">2. Kuyrukta</option>
+                <option value="3">3. 3D Baskıda</option>
+                <option value="4">4. IPA Yıkama / UV Kür</option>
+                <option value="5">5. Destek & Zımpara</option>
+                <option value="6">6. Astar & Boyama</option>
+                <option value="7">7. Kalite Kontrol (QC)</option>
+                <option value="8">8. Kargolandı</option>
+              </select>
+              <button type="button" class="btn secondary small" id="exportOrdersCsvBtn">📥 CSV İndir</button>
+            </div>
+          </div>
+
+          <div class="panel-box">
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Sipariş Kodu</th>
+                    <th>Müşteri</th>
+                    <th>Ürün & Konfigürasyon</th>
+                    <th>Güncel Aşama</th>
+                    <th>Atanan Cihaz</th>
+                    <th>Tahmini / Kargo</th>
+                    <th>Hızlı İşlem</th>
+                  </tr>
+                </thead>
+                <tbody id="ordersFullTable">
+                  <!-- JS Doldurur -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. KANBAN ÜRETİM HATTI -->
+        <section class="tab-pane" id="pane-kanban">
+          <div class="pane-header">
+            <div>
+              <h2>8 Aşamalı Zanaat & Atölye Panosu</h2>
+              <p>Sipariş biletlerini kartlar üzerinden tek tıkla bir sonraki üretim istasyonuna aktarın.</p>
+            </div>
+            <button class="btn secondary small" id="refreshKanbanBtn">Yenile ↻</button>
+          </div>
+
+          <div class="kanban-grid-admin" id="adminKanbanBoard">
+            <!-- JS Doldurur -->
+          </div>
+        </section>
+
+        <!-- 4. YAZICI ÇİFTLİĞİ & REÇİNE ENVANTERİ -->
+        <section class="tab-pane" id="pane-printers">
+          <div class="pane-header">
+            <div>
+              <h2>SLA / FDM Yazıcı Çiftliği ve Reçine Tankı Yönetimi</h2>
+              <p>Makinelerin operasyonel sıcaklıklarını, tank doluluklarını ve aktif iş yüklerini denetleyin.</p>
+            </div>
+            <button class="btn primary small" id="openAddPrinterModal">+ Yeni Yazıcı Ekle</button>
+          </div>
+
+          <div class="printers-large-grid" id="printersList">
+            <!-- JS Doldurur -->
+          </div>
+
+          <!-- Reçine Hammadde Stok Takibi -->
+          <div class="panel-box mt-4">
+            <div class="box-head">
+              <div>
+                <h3>🧪 Fotopolimer Reçine Stok & Tüketim Takibi</h3>
+                <p class="box-sub">Parti bazında kalan reçine miktarları ve kritik seviye uyarıları</p>
+              </div>
+              <button class="btn secondary small" id="openAddResinModal">+ Reçine Stoğu Ekle</button>
+            </div>
+
+            <div class="resin-stock-grid" id="resinStockList">
+              <!-- JS Doldurur -->
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. ÜRÜN & KATALOG YÖNETİMİ -->
+        <section class="tab-pane" id="pane-products">
+          <div class="pane-header">
+            <div>
+              <h2>Mağaza Ürün & Figür Kataloğu</h2>
+              <p>Sitede sergilenen koleksiyon figürlerini yönetin, yeni model ekleyin veya fiyatlarını güncelleyin.</p>
+            </div>
+            <button class="btn primary small" id="openAddProductModal">+ Yeni Figür Ekle</button>
+          </div>
+
+          <div class="panel-box">
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Görsel</th>
+                    <th>Ürün Adı</th>
+                    <th>Kategori</th>
+                    <th>Temel Fiyat</th>
+                    <th>Stok</th>
+                    <th>Önerilen Reçine</th>
+                    <th>Varsayılan Ölçek</th>
+                    <th>İşlemler</th>
+                  </tr>
+                </thead>
+                <tbody id="adminProductsTable">
+                  <!-- JS Doldurur -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5.5. ÜRÜN STOK TAKİBİ & ENVANTER YÖNETİMİ -->
+        <section class="tab-pane" id="pane-stock">
+          <div class="pane-header">
+            <div>
+              <h2>📦 Ürün Stok Takibi & Hareket Günlüğü</h2>
+              <p>Tüm katalog ürünlerinin anlık stok seviyelerini, kritik eşiklerini, envanter değerini ve giriş/çıkış hareketlerini yönetin.</p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn secondary small" id="exportStockCsvBtn">📥 Stok CSV</button>
+              <button type="button" class="btn secondary small" id="exportMovementsCsvBtn">📥 Hareketler CSV</button>
+              <button class="btn secondary small" id="refreshStockBtn">🔄 Stokları Yenile</button>
+            </div>
+          </div>
+
+          <!-- KPI Özet Kartları -->
+          <div class="stock-kpi-grid" id="stockKpiGrid"></div>
+
+          <!-- Kritik / Tükenen Stok Uyarı Şeridi -->
+          <div class="stock-alert-banner" id="stockAlertBanner" hidden>
+            <div class="stock-alert-banner-left">
+              <span class="stock-alert-icon">⚠️</span>
+              <div id="stockAlertBannerText"></div>
+            </div>
+            <div class="stock-alert-banner-actions">
+              <button type="button" class="btn small" id="btnFilterOutOfStock">Tükenenleri Göster</button>
+              <button type="button" class="btn small" id="btnFilterLowStock">Kritikleri Göster</button>
+            </div>
+          </div>
+
+          <!-- Filtreleme & Arama Çubuğu -->
+          <div class="panel-box">
+            <div class="stock-toolbar">
+              <input type="text" id="stockSearchInput" placeholder="Ürün adı veya kategori ara...">
+              <select id="stockCategoryFilter" aria-label="Kategori filtresi">
+                <option value="all">Tüm Kategoriler</option>
+                <option value="Anime">Anime</option>
+                <option value="Gaming">Gaming</option>
+                <option value="Fantasy / Sci-Fi">Fantasy / Sci-Fi</option>
+                <option value="Tabletop Miniatures">Tabletop Miniatures</option>
+                <option value="Diorama Accessories">Diorama Accessories</option>
+                <option value="Busts & Statues">Busts & Statues</option>
+              </select>
+              <select id="stockStatusFilter" aria-label="Stok durumu filtresi">
+                <option value="all">Tüm Durumlar</option>
+                <option value="out_of_stock">Tükendi (0)</option>
+                <option value="low_stock">Kritik Stok</option>
+                <option value="in_stock">Stokta Yeterli</option>
+              </select>
+              <select id="stockSortSelect" aria-label="Stok sıralaması">
+                <option value="qty-asc">Stok: En Düşük Önce</option>
+                <option value="qty-desc">Stok: En Yüksek Önce</option>
+                <option value="value-desc">Envanter Değeri: Yüksekten Düşüğe</option>
+                <option value="name">Ürün Adı (A-Z)</option>
+              </select>
+            </div>
+
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Ürün</th>
+                    <th>Kategori</th>
+                    <th>Durum</th>
+                    <th>Mevcut Stok</th>
+                    <th>Kritik Eşik</th>
+                    <th>Stok Değeri</th>
+                    <th style="text-align:right;">Hızlı İşlem</th>
+                  </tr>
+                </thead>
+                <tbody id="adminStockTable">
+                  <tr><td colspan="7" style="text-align:center; padding:24px; color:var(--text-muted);">Stok verileri yükleniyor...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Son Stok Hareketleri Günlüğü -->
+          <div class="panel-box mt-4">
+            <div class="box-head">
+              <div>
+                <h3>📜 Son Stok Hareketleri Günlüğü</h3>
+                <p class="box-sub">Manuel giriş/çıkışlar, sayım düzeltmeleri ve sipariş kaynaklı otomatik düşümler</p>
+              </div>
+              <span class="stock-move-count" id="stockMovementsCount">0 hareket</span>
+            </div>
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Tarih</th>
+                    <th>Ürün</th>
+                    <th>Değişim</th>
+                    <th>Önceki → Yeni</th>
+                    <th>Sebep & Not</th>
+                    <th>İşlemi Yapan</th>
+                  </tr>
+                </thead>
+                <tbody id="stockMovementsTable">
+                  <tr><td colspan="6" style="text-align:center; padding:22px; color:var(--text-muted);">Henüz stok hareketi kaydedilmedi.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. QC & KIRILMA GÜNLÜĞÜ -->
+        <section class="tab-pane" id="pane-qc-breakage">
+          <div class="pane-header">
+            <div>
+              <h2>Kalite Kontrol (QC) & Kırılgan Parça Muayene Günlüğü</h2>
+              <p>Raporda hedeflenen sıfır hata ve kırılmasız teslimat için dijital denetim kayıtları.</p>
+            </div>
+            <button class="btn primary small" id="openNewQcLogModal">+ Yeni Hata / Muayene Kaydı</button>
+          </div>
+
+          <div class="dash-grid-split">
+            <!-- Muayene Protokolü Checklist -->
+            <div class="panel-box">
+              <div class="box-head">
+                <h3>📋 Standart Sevkiyat Öncesi 5 Maddelik QC Checklist</h3>
+              </div>
+              <div class="qc-checklist">
+                <label class="check-row">
+                  <input type="checkbox" checked disabled>
+                  <div>
+                    <strong>1. Reçine Moleküler Tam Kürlenme Testi</strong>
+                    <span>Parça yüzeyinde yapışkanlık veya artık alkol kalıntısı yok (405nm UV testi).</span>
+                  </div>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" checked disabled>
+                  <div>
+                    <strong>2. Cerrahi Destek Pürüz Temizliği</strong>
+                    <span>Temas noktalarındaki mikro çukurlar dolgulanmış ve 1500 kum ıslak zımparalanmış.</span>
+                  </div>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" checked disabled>
+                  <div>
+                    <strong>3. Narin Uzuv Esneklik & Darbe Dayanımı</strong>
+                    <span>Kılıç uçları, anten ve parmaklar Tough resin mikro esneme testini geçti.</span>
+                  </div>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" checked disabled>
+                  <div>
+                    <strong>4. Manyetik Eklem & Kaide Uyumu</strong>
+                    <span>N35 neodimyum mıknatıslar polarite kontrolüyle yuvalarına sıfır boşlukla oturdu.</span>
+                  </div>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" checked disabled>
+                  <div>
+                    <strong>5. CNC Kesimli EVA Köpük Yataklama</strong>
+                    <span>Statü kutusu darbe emici süngerle mühürlendi, kırılma sigortası onaylandı.</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Kırılma / Hata Kayıtları -->
+            <div class="panel-box">
+              <div class="box-head">
+                <h3>Son Kalite Kontrol & Kırılma Kayıtları (Breakage Logs)</h3>
+              </div>
+              <div class="table-responsive">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>İş Kodu</th>
+                      <th>Tespit Edilen Durum</th>
+                      <th>Uygulanan Aksiyon</th>
+                      <th>Sonuç</th>
+                    </tr>
+                  </thead>
+                  <tbody id="qcLogsTable">
+                    <!-- JS Doldurur -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6.5. MÜŞTERİ YORUM & PUAN YÖNETİMİ -->
+        <section class="tab-pane" id="pane-reviews">
+          <div class="panel-card">
+            <div class="panel-head">
+              <div>
+                <h2>⭐ Ürün Değerlendirme & Yorum Yönetimi</h2>
+                <span class="sub">Müşterilerin ürünlere bıraktığı puanları ve yorumları izleyin, gerekirse moderasyon uygulayın.</span>
+              </div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button type="button" class="btn secondary small" id="exportReviewsCsvBtn">📥 Yorumları CSV İndir</button>
+                <button class="btn secondary small" id="refreshReviewsBtn">🔄 Yorumları Yenile</button>
+              </div>
+            </div>
+
+            <div id="adminReviewStats"
+              style="display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:12px; margin:16px 0;">
+            </div>
+
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin:0 0 14px 0;">
+              <input type="text" id="adminReviewSearch" placeholder="Ürün, kullanıcı veya yorum ara..."
+                style="flex:1 1 220px; background:var(--bg-elevated, #110f17); border:1px solid var(--line); border-radius:8px; padding:9px 12px; color:#fff; font-size:13px;">
+              <select id="adminReviewRatingFilter"
+                style="background:var(--bg-elevated, #110f17); border:1px solid var(--line); border-radius:8px; padding:9px 12px; color:#fff; font-size:13px;">
+                <option value="all">Tüm Puanlar</option>
+                <option value="5">5 Yıldız (★★★★★)</option>
+                <option value="4">4 Yıldız (★★★★☆)</option>
+                <option value="3">3 Yıldız (★★★☆☆)</option>
+                <option value="2">2 Yıldız (★★☆☆☆)</option>
+                <option value="1">1 Yıldız (★☆☆☆☆)</option>
+              </select>
+            </div>
+
+            <div class="table-responsive" style="border:1px solid var(--line); border-radius:8px;">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Ürün</th>
+                    <th>Kullanıcı</th>
+                    <th>Puan</th>
+                    <th>Yorum</th>
+                    <th>Tarih</th>
+                    <th style="text-align:right;">İşlem</th>
+                  </tr>
+                </thead>
+                <tbody id="adminReviewsTbody">
+                  <tr><td colspan="6" style="text-align:center; padding:24px; color:var(--text-muted);">Yorumlar yükleniyor...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6.6. MÜŞTERİ & EKİP YÖNETİMİ (CRM) -->
+        <section class="tab-pane" id="pane-customers">
+          <div class="pane-header">
+            <div>
+              <h2>👥 Müşteri & Ekip Yönetimi (CRM)</h2>
+              <p>Kayıtlı koleksiyoncuları ve atölye yöneticilerini inceleyin, rol/parola yönetin veya yeni üye ekleyin.</p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn secondary small" id="exportCustomersCsvBtn">📥 CSV İndir</button>
+              <button type="button" class="btn secondary small" id="refreshCustomersBtn">🔄 Yenile</button>
+              <button type="button" class="btn primary small" id="openNewUserModal">+ Yeni Üye / Yönetici</button>
+            </div>
+          </div>
+
+          <div class="stock-kpi-grid" id="crmKpiGrid"></div>
+
+          <div class="panel-box">
+            <div class="stock-toolbar">
+              <input type="text" id="crmSearchInput" placeholder="Ad soyad, e-posta veya ilgi alanı ara...">
+              <select id="crmRoleFilter" aria-label="Rol filtresi">
+                <option value="all">Tüm Roller</option>
+                <option value="customer">Sadece Müşteriler</option>
+                <option value="admin">Sadece Yöneticiler</option>
+              </select>
+            </div>
+
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Kullanıcı</th>
+                    <th>Rol</th>
+                    <th>İlgi Alanı</th>
+                    <th>Sipariş</th>
+                    <th>Toplam Harcama</th>
+                    <th>Yorum</th>
+                    <th style="text-align:right;">İşlemler</th>
+                  </tr>
+                </thead>
+                <tbody id="adminCustomersTable">
+                  <tr><td colspan="7" style="text-align:center; padding:24px; color:var(--text-muted);">Üyeler yükleniyor...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6.7. KUPON & İNDİRİM KODU YÖNETİMİ -->
+        <section class="tab-pane" id="pane-coupons">
+          <div class="pane-header">
+            <div>
+              <h2>🎟️ Kupon & İndirim Kodu Yönetimi</h2>
+              <p>Kampanya kodları oluşturun; müşteriler sepet ekranında kodu girerek anında indirim kazanır.</p>
+            </div>
+            <button type="button" class="btn secondary small" id="refreshCouponsBtn">🔄 Yenile</button>
+          </div>
+
+          <div class="stock-kpi-grid" id="couponKpiGrid"></div>
+
+          <div class="dash-grid-split" style="grid-template-columns: 0.95fr 1.55fr;">
+            <!-- Yeni Kupon Formu -->
+            <div class="panel-box">
+              <div class="box-head">
+                <h3>+ Yeni Kupon Oluştur</h3>
+              </div>
+              <form id="formCreateCoupon" class="coupon-create-form">
+                <label>
+                  <span>Kupon Kodu</span>
+                  <input type="text" id="couponCodeInput" required maxlength="32" placeholder="Örn: VOXIUM15" style="text-transform:uppercase;">
+                </label>
+                <div class="grid-2">
+                  <label>
+                    <span>İndirim Türü</span>
+                    <select id="couponTypeSelect">
+                      <option value="percent">Yüzde (%)</option>
+                      <option value="fixed">Sabit Tutar (₺)</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span>İndirim Değeri</span>
+                    <input type="number" id="couponValueInput" required min="1" step="0.01" placeholder="15">
+                  </label>
+                </div>
+                <div class="grid-2">
+                  <label>
+                    <span>Min. Sepet Tutarı (₺)</span>
+                    <input type="number" id="couponMinOrderInput" min="0" step="1" value="0">
+                  </label>
+                  <label>
+                    <span>Kullanım Limiti (Ops.)</span>
+                    <input type="number" id="couponMaxUsesInput" min="1" step="1" placeholder="Sınırsız">
+                  </label>
+                </div>
+                <label>
+                  <span>Son Kullanma Tarihi (Ops.)</span>
+                  <input type="date" id="couponExpiresInput">
+                </label>
+                <label>
+                  <span>Kampanya Açıklaması (Ops.)</span>
+                  <input type="text" id="couponDescInput" maxlength="200" placeholder="Örn: İlk siparişe özel %15 indirim">
+                </label>
+                <p id="couponFormError" class="edit-product-error" role="alert" hidden></p>
+                <button type="submit" class="btn primary full" id="couponCreateBtn">🎟️ Kuponu Oluştur & Yayınla</button>
+              </form>
+            </div>
+
+            <!-- Aktif Kuponlar Tablosu -->
+            <div class="panel-box">
+              <div class="box-head">
+                <h3>Kayıtlı Kupon Kodları</h3>
+              </div>
+              <div class="table-responsive">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Kod</th>
+                      <th>İndirim</th>
+                      <th>Min. Sepet</th>
+                      <th>Kullanım</th>
+                      <th>Son Tarih</th>
+                      <th>Durum</th>
+                      <th style="text-align:right;">İşlem</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminCouponsTable">
+                    <tr><td colspan="7" style="text-align:center; padding:24px; color:var(--text-muted);">Kuponlar yükleniyor...</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. SQLITE VERİTABANI GEZGİNİ -->
+        <section class="tab-pane" id="pane-database">
+          <div class="panel-card">
+            <div class="panel-head">
+              <div>
+                <h2>🗄️ SQLite İlişkisel Veritabanı Gezgini</h2>
+                <span class="sub"><code>voxium.db</code> dosyasındaki tabloları ve canlı veritabanı kayıtlarını doğrudan
+                  tarayıcıdan inceleyin.</span>
+              </div>
+              <button class="btn secondary small" id="refreshDbBtn">🔄 Verileri Yenile</button>
+            </div>
+
+            <!-- DB Bilgi & Metrik Kartları -->
+            <div id="dbMetaCards"
+              style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:12px; margin:16px 0;">
+              <!-- JS Dinamik Doldurur -->
+            </div>
+
+            <!-- Tablo Seçici Butonlar -->
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin:14px 0;" id="dbTableButtons">
+              <!-- JS Dinamik Doldurur: users, figures, orders, printers, inventory, qc_logs -->
+            </div>
+
+            <!-- Seçili Tablo Başlığı & Sayacı -->
+            <div style="display:flex; justify-content:space-between; align-items:center; margin:14px 0 8px 0;">
+              <strong id="activeDbTableName" style="font-size:15px; color:#fff;">Tablo: users</strong>
+              <small id="activeDbRowCount" style="color:var(--text-muted);">5 Kayıt</small>
+            </div>
+
+            <!-- Canlı Tablo -->
+            <div class="table-responsive"
+              style="max-height:500px; overflow-y:auto; border:1px solid var(--line); border-radius:8px;">
+              <table class="admin-table" id="dbLiveTable">
+                <thead id="dbLiveThead"></thead>
+                <tbody id="dbLiveTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ======================================================================
+       MODALLAR
+       ====================================================================== -->
+
+  <!-- 1. Yeni İş Emri / Sipariş Modalı -->
+  <dialog id="modalNewOrder" class="admin-modal">
+    <form method="dialog" class="modal-form" id="formNewOrder">
+      <div class="modal-header">
+        <h3>+ Yeni Üretim İş Emri Oluştur</h3>
+        <button type="button" class="modal-close" data-close-modal="modalNewOrder">✕</button>
+      </div>
+
+      <label>
+        <span>Müşteri Adı / Sipariş Sahibi</span>
+        <input type="text" id="newOrderCustomer" required placeholder="Örn: Arda B.">
+      </label>
+
+      <label>
+        <span>Figür Modeli</span>
+        <select id="newOrderProductSelect" required>
+          <!-- JS doldurur -->
+        </select>
+      </label>
+
+      <div class="grid-2">
+        <label>
+          <span>Ölçek</span>
+          <select id="newOrderScale">
+            <option value="tabletop">Tabletop 32mm (Masaüstü)</option>
+            <option value="1/12">1/12 Ölçek (~15cm)</option>
+            <option value="1/8" selected>1/8 Ölçek (~28cm)</option>
+            <option value="1/6">1/6 Büyük Statü (~35cm)</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Bitiş Aşaması</span>
+          <select id="newOrderFinish">
+            <option value="raw">Ham Reçine</option>
+            <option value="primed" selected>Astarlı (Primed Grey)</option>
+            <option value="handpainted">Artisan El Boyaması</option>
+          </select>
+        </label>
+      </div>
+
+      <label>
+        <span>Atanacak 3D Yazıcı</span>
+        <select id="newOrderPrinter">
+          <option value="Elegoo Saturn 4 Ultra #01">Elegoo Saturn 4 Ultra #01</option>
+          <option value="Elegoo Saturn 4 Ultra #02">Elegoo Saturn 4 Ultra #02</option>
+          <option value="Phrozen Sonic Mega 8K">Phrozen Sonic Mega 8K</option>
+          <option value="Formlabs Form 4 SLA">Formlabs Form 4 SLA</option>
+        </select>
+      </label>
+
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" data-close-modal="modalNewOrder">Vazgeç</button>
+        <button type="submit" class="btn primary">İş Emrini Başlat</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- 2. Yeni Ürün Ekleme Modalı -->
+  <dialog id="modalNewProduct" class="admin-modal">
+    <form class="modal-form" id="formNewProduct">
+      <div class="modal-header">
+        <h3>+ Mağazaya Yeni Figür Ekle</h3>
+        <button type="button" class="modal-close" data-close-modal="modalNewProduct">✕</button>
+      </div>
+
+      <label>
+        <span>Figür Adı</span>
+        <input type="text" id="newProdName" required placeholder="Örn: Mecha Titan X">
+      </label>
+
+      <div class="grid-2">
+        <label>
+          <span>Kategori</span>
+          <select id="newProdCategory" required>
+            <option value="" selected disabled>Kategori seçin</option>
+            <option value="Anime">Anime & Manga</option>
+            <option value="Gaming">Gaming & Pop-Kültür</option>
+            <option value="Fantasy / Sci-Fi">Fantasy & Sci-Fi</option>
+            <option value="Tabletop Miniatures">Tabletop Miniatures (28/32mm)</option>
+            <option value="Diorama Accessories">Diorama Accessories</option>
+            <option value="Busts & Statues">Busts & Statues</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Temel Fiyat (₺)</span>
+          <input type="number" id="newProdPrice" required placeholder="499" min="50">
+        </label>
+      </div>
+
+      <label>
+        <span>Önerilen Reçine</span>
+        <input type="text" id="newProdResin" value="8K Tough Grey" required>
+      </label>
+
+      <!-- Ürün Görseli Yükleme & Önizleme Alanı -->
+      <div class="prod-img-box">
+        <label>
+          <span>Ürün Görseli</span>
+        </label>
+        
+        <div class="img-mode-toggle">
+          <button type="button" class="img-mode-btn active" id="btnModeUpload">📁 Kendi Görselini Yükle</button>
+          <button type="button" class="img-mode-btn" id="btnModePreset">🖼️ Hazır Görsellerden Seç</button>
+        </div>
+
+        <!-- 1. Kendi Dosyasını Yükleme Alanı -->
+        <div id="boxUploadCustom" class="img-upload-pane">
+          <div class="img-dropzone" id="prodImgDropzone">
+            <input type="file" id="newProdFileInput" accept="image/png, image/jpeg, image/webp, image/gif" style="display:none;">
+            <div class="dropzone-content" id="dropzonePrompt">
+              <span class="dropzone-icon">📷</span>
+              <div class="dropzone-text">
+                <strong>Fotoğraf Seçmek veya Sürüklemek İçin Tıklayın</strong>
+                <small>PNG, JPG veya WEBP • Boyut sınırı yok</small>
+              </div>
+            </div>
+            <div class="dropzone-preview" id="dropzonePreview" style="display:none;">
+              <img id="newProdPreviewImg" src="" alt="Görsel Önizleme">
+              <div class="dropzone-preview-overlay">
+                <span id="newProdFileName" class="preview-filename">gorsel.jpg</span>
+                <button type="button" class="btn-change-img" id="btnRemoveProdImg">✕ Değiştir</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Hazır Dosya Seçimi -->
+        <div id="boxSelectPreset" class="img-upload-pane" style="display:none;">
+          <select id="newProdImageSelect">
+            <option value="samurai.webp">samurai.webp (Siber Samuray)</option>
+            <option value="beholder.webp">beholder.webp (Kadim Gözcü Beholder)</option>
+            <option value="dark-knight.webp">dark-knight.webp (Düşmüş Şövalye Büstü)</option>
+            <option value="mecha-titan.webp">mecha-titan.webp (Gözcü Mecha Titan)</option>
+            <option value="portal.webp">portal.webp (Rünik Portal Kaidesi)</option>
+            <option value="dragon.webp">dragon.webp (Kadim Gölge Ejderhası)</option>
+            <option value="astronaut.webp">astronaut.webp (Siber Astronot)</option>
+            <option value="knight.webp">knight.webp (Muhafız Şövalye)</option>
+            <option value="hero.webp">hero.webp (Anime Kahramanı)</option>
+            <option value="mystery.webp">mystery.webp (Valkyrie Büstü)</option>
+            <option value="controller.webp">controller.webp (Mecha Konsol Standı)</option>
+            <option value="cat-decor.webp">cat-decor.webp (Kale Diorama)</option>
+            <option value="cat-desk.webp">cat-desk.webp (Zen Kedi)</option>
+          </select>
+        </div>
+      </div>
+
+      <label>
+        <span>Ürün Açıklaması</span>
+        <textarea id="newProdDesc" rows="3"
+          placeholder="Figürün detayları, mikron çözünürlüğü ve tasarımı..."></textarea>
+      </label>
+
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" data-close-modal="modalNewProduct">Vazgeç</button>
+        <button type="submit" class="btn primary" id="btnSubmitNewProduct">Ürünü Yayınla</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- 3. Yeni Reçine Stoğu Ekleme Modalı -->
+  <dialog id="modalNewResin" class="admin-modal">
+    <form method="dialog" class="modal-form" id="formNewResin">
+      <div class="modal-header">
+        <h3>+ Yeni Reçine Partisi Girişi</h3>
+        <button type="button" class="modal-close" data-close-modal="modalNewResin">✕</button>
+      </div>
+
+      <label>
+        <span>Reçine Adı & Tipi</span>
+        <input type="text" id="newResinName" required placeholder="Örn: Siraya Tech Tenacious 8K">
+      </label>
+
+      <div class="grid-2">
+        <label>
+          <span>Renk / Tip</span>
+          <input type="text" id="newResinColor" required placeholder="Örn: Smokey Black (Tough)">
+        </label>
+
+        <label>
+          <span>Miktar (kg)</span>
+          <input type="number" step="0.5" id="newResinAmount" required placeholder="2.0" min="0.5">
+        </label>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" data-close-modal="modalNewResin">Vazgeç</button>
+        <button type="submit" class="btn primary">Stoğa Ekle</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- 4. Yeni QC / Kırılma Kaydı Modalı -->
+  <dialog id="modalNewQcLog" class="admin-modal">
+    <form method="dialog" class="modal-form" id="formNewQcLog">
+      <div class="modal-header">
+        <h3>+ Kalite Kontrol & Hata Kaydı Gir</h3>
+        <button type="button" class="modal-close" data-close-modal="modalNewQcLog">✕</button>
+      </div>
+
+      <label>
+        <span>Sipariş Kodu</span>
+        <input type="text" id="newQcOrderId" required placeholder="Örn: VX-1082">
+      </label>
+
+      <label>
+        <span>Muayene / Tespit Edilen Durum</span>
+        <input type="text" id="newQcIssue" required placeholder="Örn: Kanat ucunda mikro destek ayrılması">
+      </label>
+
+      <label>
+        <span>Uygulanan Aksiyon</span>
+        <textarea id="newQcAction" required
+          placeholder="Örn: Dilimleme açısı +15° çevrildi, 1000 kum zımpara ve lokal UV reçine kaynağı yapıldı."></textarea>
+      </label>
+
+      <label>
+        <span>Sonuç Durumu</span>
+        <select id="newQcResult">
+          <option value="Başarılı (QC Onaylandı)">Başarılı (QC Onaylandı)</option>
+          <option value="Yeniden Basıma Gönderildi">Yeniden Basıma Gönderildi</option>
+          <option value="İnceleme Bekliyor">İnceleme Bekliyor</option>
+        </select>
+      </label>
+
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" data-close-modal="modalNewQcLog">Vazgeç</button>
+        <button type="submit" class="btn primary">Kaydet</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- 5. Sipariş, 3D Model & Fotoğraf İnceleme Modalı -->
+  <dialog id="modalViewOrder" class="admin-modal view-order-modal">
+    <div class="modal-header">
+      <div>
+        <span class="auth-tag" id="voTypeTag">SİPARİŞ DETAYI</span>
+        <h3 id="voOrderTitle">#VX-XXXX — Sipariş & 3D Model İnceleme</h3>
+      </div>
+      <button type="button" class="modal-close" data-close-modal="modalViewOrder">✕</button>
+    </div>
+
+    <div class="order-view-grid">
+      <!-- Sol: Görsel veya 3D CAD Önizleme Kartı -->
+      <div class="vo-preview-box" id="voPreviewBox">
+        <!-- JS Dinamik Doldurur -->
+      </div>
+
+      <!-- Sağ: Teknik Üretim & Müşteri Parametreleri -->
+      <div class="vo-details-box">
+        <div class="vo-field-group">
+          <label>Müşteri & İletişim</label>
+          <strong id="voCustomerName" style="color:#fff; font-size:14px;">-</strong>
+          <span id="voCustomerEmail" style="color:var(--text-muted); font-size:12px;">-</span>
+        </div>
+
+        <div class="vo-field-grid">
+          <div>
+            <label>Atanan 3D Yazıcı</label>
+            <code id="voPrinter" style="color:var(--cyan);">-</code>
+          </div>
+          <div>
+            <label>Reçine Türü</label>
+            <strong id="voResin" style="color:#d8b580;">-</strong>
+          </div>
+        </div>
+
+        <div class="vo-field-grid">
+          <div>
+            <label>Üretim Aşaması</label>
+            <div><span class="t-badge active" id="voStageBadge">-</span></div>
+          </div>
+          <div>
+            <label>Sipariş Tutarı</label>
+            <strong id="voPrice" style="color:var(--emerald); font-size:15px;">-</strong>
+          </div>
+        </div>
+
+        <div class="vo-field-group">
+          <label>Spesifikasyonlar & Seçenekler</label>
+          <p id="voSpecs" style="font-size:12.5px; color:var(--text-muted); margin:0;">-</p>
+        </div>
+
+        <div class="vo-field-group" id="voNotesWrap">
+          <label>Müşteri Notu / 3D Model İndirme Linki</label>
+          <div id="voNotes" style="font-size:12px; background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); padding:8px 10px; border-radius:6px; color:#e2e8f0; word-break:break-all;">-</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Alt Aksiyonlar & Aşama Yönetimi -->
+    <div class="vo-footer">
+      <div class="vo-stage-controls">
+        <span>Aşamayı Güncelle:</span>
+        <select id="voStageSelect" class="form-input" style="width:auto; padding:6px 10px; font-size:12px; background:var(--bg-elevated); color:#fff; border:1px solid var(--border-subtle); border-radius:6px;">
+          <option value="1">1. Dosya İnceleme & Dilimleme</option>
+          <option value="2">2. Reçine Hazırlığı & Tank Dolumu</option>
+          <option value="3">3. 8K SLA 3D Baskı Süreci</option>
+          <option value="4">4. İPA Yıkama</option>
+          <option value="5">5. Destek Sökümü</option>
+          <option value="6">6. 405nm UV Kürleme</option>
+          <option value="7">7. Final QC & Kırılma Testi</option>
+          <option value="8">8. Paketleme & Kargoya Teslim</option>
+        </select>
+        <button type="button" class="btn primary small" id="voUpdateStageBtn">Uygula ✓</button>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <button type="button" class="btn secondary small" id="voOpenQcBtn">🔬 QC Kaydı Aç</button>
+        <button type="button" class="btn secondary small" data-close-modal="modalViewOrder">Kapat ✕</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 6. Yeni 3D Yazıcı Ekleme Modalı -->
+  <dialog id="modalNewPrinter" class="admin-modal">
+    <form method="dialog" class="modal-form" id="formNewPrinter">
+      <div class="modal-header">
+        <h3>+ Yeni 3D Yazıcı Ekle (Makine Parkuru)</h3>
+        <button type="button" class="modal-close" data-close-modal="modalNewPrinter">✕</button>
+      </div>
+
+      <label>
+        <span>Yazıcı Adı & Seri Kodu</span>
+        <input type="text" id="newPrinterName" required placeholder="Örn: Elegoo Saturn 4 Ultra #03">
+      </label>
+
+      <div class="grid-2">
+        <label>
+          <span>Baskı Teknolojisi</span>
+          <select id="newPrinterTech" required>
+            <option value="12K Mono LCD SLA">12K Mono LCD SLA (Ultra Detay)</option>
+            <option value="8K Büyük Hacim SLA">8K Büyük Hacim SLA</option>
+            <option value="LFD Endüstriyel Reçine">LFD Endüstriyel Reçine</option>
+            <option value="MSLA Yüksek Hızlı Reçine">MSLA Yüksek Hızlı Reçine</option>
+            <option value="DLP Hassas Mühendislik">DLP Hassas Mühendislik</option>
+            <option value="FDM Hızlı Prototipleme">FDM Hızlı Prototipleme</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Başlangıç Durumu</span>
+          <select id="newPrinterStatus">
+            <option value="idle" selected>Hazır / Boşta</option>
+            <option value="printing">Baskıda</option>
+            <option value="maintenance">Bakımda / Kalibrasyon</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid-2">
+        <label>
+          <span>Reçine Tankı Doluluğu (%)</span>
+          <input type="number" id="newPrinterTank" min="0" max="100" value="100" required placeholder="100">
+        </label>
+
+        <label>
+          <span>Operasyon Isısı (°C)</span>
+          <input type="number" step="0.1" id="newPrinterTemp" value="25.0" required placeholder="25.0">
+        </label>
+      </div>
+
+      <label>
+        <span>Aktif İş Açıklaması (Opsiyonel)</span>
+        <input type="text" id="newPrinterJob" placeholder="Örn: Yeni İş Bekleniyor">
+      </label>
+
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" data-close-modal="modalNewPrinter">Vazgeç</button>
+        <button type="submit" class="btn primary">Yazıcıyı Parkura Ekle</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="modalEditProduct" class="admin-modal product-edit-dialog" aria-labelledby="editProductTitle">
+    <form class="modal-form" id="formEditProduct">
+      <div class="modal-header"><h3 id="editProductTitle">Ürünü düzenle</h3><button type="button" class="modal-close" data-close-modal="modalEditProduct" aria-label="Kapat">✕</button></div>
+      <div class="grid-2"><label>Ürün adı<input id="editProdName" required maxlength="200"></label><label>Kategori<select id="editProdCategory" required><option>Anime</option><option>Gaming</option><option>Fantasy / Sci-Fi</option><option>Tabletop Miniatures</option><option>Diorama Accessories</option><option>Busts & Statues</option></select></label></div>
+      <div class="grid-2"><label>Başlangıç fiyatı (₺)<input id="editProdPrice" type="number" min="0.01" step="0.01" required></label><label>Fiyatın esas aldığı ölçek<select id="editProdScale"><option value="tabletop">Tabletop (32 mm)</option><option value="1/12">1/12</option><option value="1/8">1/8</option><option value="1/6">1/6</option><option value="1/4">1/4</option></select></label></div>
+      <div class="grid-2"><label>Reçine / malzeme<input id="editProdResin" required maxlength="200"></label><label>Ürün etiketi<input id="editProdBadge" maxlength="100" placeholder="Örn. Yeni koleksiyon"></label></div>
+      <label>Açıklama<textarea id="editProdDesc" rows="4" maxlength="5000"></textarea></label>
+      <label>Teknik özellikler<input id="editProdSpecs" maxlength="600"></label>
+      <div class="grid-2"><label>Kesin ölçüler<input id="editProdDimensions" maxlength="200" placeholder="Örn. 28 cm yükseklik × 16 cm genişlik"></label><label>Boyut filtresindeki grup<select id="editProdSize"><option value="">Ölçü bilgisinden otomatik belirle</option><option value="tabletop">Tabletop / minyatür</option><option value="small">20 cm ve altı</option><option value="medium">21–30 cm</option><option value="large">30 cm üzeri</option><option value="unknown">Henüz belirtilmedi</option></select></label></div>
+      <fieldset class="edit-product-section"><legend>Görseller</legend><div class="edit-main-image"><img id="editProdImagePreview" alt="Ana ürün görseli"><div><label>Ana görseli değiştir<input type="file" id="editProdImageFile" accept="image/png,image/jpeg,image/webp,image/gif"></label><label>Görsel türü<select id="editProdImageKind"><option value="concept">Temsili tasarım görseli</option><option value="photo">Ürün fotoğrafı</option></select></label></div></div><p class="edit-help">Gerçek baskı fotoğraflarını, farklı açıları ve detay çekimlerini galeriye ekleyebilirsin. Her dosya en fazla 8 MB olabilir.</p><div id="editProdGallery" class="edit-gallery-list"></div><label>Galeriye fotoğraf ekle<input type="file" id="editProdGalleryFiles" accept="image/png,image/jpeg,image/webp,image/gif" multiple></label></fieldset>
+      <fieldset class="edit-product-section"><legend>Sunulan yüzey bitişleri</legend><div class="edit-finish-choices"><label><input type="checkbox" name="editFinish" value="raw"> Ham reçine</label><label><input type="checkbox" name="editFinish" value="primed"> Astarlı / boyasız</label><label><input type="checkbox" name="editFinish" value="handpainted"> El boyaması</label></div></fieldset>
+      <fieldset class="edit-product-section"><legend>Üretim ve teslimat</legend><div class="grid-2"><label>Asgari üretim (iş günü)<input id="editProdMinDays" type="number" min="1" max="90" required></label><label>Azami üretim (iş günü)<input id="editProdMaxDays" type="number" min="1" max="90" required></label></div><label>El boyaması için ek süre (iş günü)<input id="editProdPaintingDays" type="number" min="0" max="90" required></label><label>Kargo açıklaması<textarea id="editProdShipping" rows="3" maxlength="600"></textarea></label><label>Kutu içeriği · her satıra bir madde<textarea id="editProdBoxContents" rows="4"></textarea></label></fieldset>
+      <p id="editProductError" class="edit-product-error" role="alert" hidden></p>
+      <div class="modal-actions"><button type="button" class="btn secondary" data-close-modal="modalEditProduct">Vazgeç</button><button type="submit" class="btn primary" id="saveEditedProduct">Değişiklikleri kaydet</button></div>
+    </form>
+  </dialog>
+
+  <!-- STOK DÜZENLEME MODALI -->
+  <dialog id="modalStockAdjust" class="admin-modal" aria-labelledby="stockModalTitle">
+    <form class="modal-form" id="formStockAdjust">
+      <div class="modal-header">
+        <h3 id="stockModalTitle">Stok Düzenle</h3>
+        <button type="button" class="modal-close" data-close-modal="modalStockAdjust" aria-label="Kapat">✕</button>
+      </div>
+
+      <div class="stock-modal-product-bar">
+        <img id="stockModalImg" src="" alt="">
+        <div>
+          <strong id="stockModalProdName">Ürün Adı</strong>
+          <small id="stockModalCurrentInfo">Mevcut stok: 0 adet · Kritik eşik: 3</small>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <label>
+          <span>İşlem Tipi</span>
+          <select id="stockAdjMode">
+            <option value="add">Stok Ekle (+)</option>
+            <option value="sub">Stok Düş (−)</option>
+            <option value="set">Kesin Adede Ayarla (=)</option>
+          </select>
+        </label>
+        <label>
+          <span id="stockAdjAmountLabel">Miktar (Adet)</span>
+          <input type="number" id="stockAdjAmount" min="0" max="999999" step="1" value="5" required>
+        </label>
+      </div>
+
+      <div class="grid-2">
+        <label>
+          <span>Kritik Stok Eşiği (Adet)</span>
+          <input type="number" id="stockAdjThreshold" min="0" max="9999" step="1" value="3" required>
+        </label>
+        <label>
+          <span>Hareket Sebebi</span>
+          <select id="stockAdjReason">
+            <option value="Stok Girişi">Stok Girişi / Yeni Baskı</option>
+            <option value="Üretim Tamamlandı">Atölye Üretimi Tamamlandı</option>
+            <option value="Sayım Düzeltme">Envanter Sayım Düzeltmesi</option>
+            <option value="Hasar / Fire">Hasar / Kırılma / Fire</option>
+            <option value="Müşteri İadesi">Müşteri İadesi</option>
+            <option value="Manuel Çıkış">Manuel Stok Çıkışı</option>
+          </select>
+        </label>
+      </div>
+
+      <label>
+        <span>Açıklama / Parti Notu (Opsiyonel)</span>
+        <input type="text" id="stockAdjNote" maxlength="240" placeholder="Örn: Parti #2026-12 veya raf sayımı">
+      </label>
+
+      <div class="stock-modal-preview" id="stockModalResultPreview"></div>
+      <p id="stockModalError" class="edit-product-error" role="alert" hidden></p>
+
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" data-close-modal="modalStockAdjust">Vazgeç</button>
+        <button type="submit" class="btn primary" id="stockModalSubmitBtn">Stoğu Güncelle ✓</button>
+      </div>
+    </form>
+  </dialog>
+  <!-- YENİ ÜYE / YÖNETİCİ EKLEME MODALI -->
+  <dialog id="modalNewUser" class="admin-modal" aria-labelledby="newUserModalTitle">
+    <form class="modal-form" id="formNewUser">
+      <div class="modal-header">
+        <h3 id="newUserModalTitle">Yeni Üye / Yönetici Ekle</h3>
+        <button type="button" class="modal-close" data-close-modal="modalNewUser" aria-label="Kapat">✕</button>
+      </div>
+      <label>
+        <span>Ad Soyad</span>
+        <input type="text" id="newUserName" required maxlength="80" placeholder="Örn: Zeynep Demir">
+      </label>
+      <label>
+        <span>E-posta Adresi</span>
+        <input type="email" id="newUserEmail" required placeholder="zeynep@voxium.com">
+      </label>
+      <div class="grid-2">
+        <label>
+          <span>Parola</span>
+          <input type="password" id="newUserPassword" required minlength="3" placeholder="En az 3 karakter">
+        </label>
+        <label>
+          <span>Hesap Rolü</span>
+          <select id="newUserRole">
+            <option value="customer">Müşteri (Customer)</option>
+            <option value="admin">Yönetici (Admin)</option>
+          </select>
+        </label>
+      </div>
+      <label>
+        <span>İlgi Alanı / Departman</span>
+        <input type="text" id="newUserInterest" maxlength="80" placeholder="Örn: Anime & Manga veya Boyama Atölyesi">
+      </label>
+      <p id="newUserError" class="edit-product-error" role="alert" hidden></p>
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" data-close-modal="modalNewUser">Vazgeç</button>
+        <button type="submit" class="btn primary" id="newUserSubmitBtn">Hesabı Oluştur ✓</button>
+      </div>
+    </form>
+  </dialog>
+  <!-- Toast -->
+  <div id="adminToast" class="admin-toast"></div>
+
+  <script src="productsData.js"></script>
+  <script src="product-gallery.js"></script>
+  <script src="catalog.js"></script>
+  <script src="admin.js"></script>
+  <script src="admin-product-editor.js"></script>
+</body>
+
+</html>

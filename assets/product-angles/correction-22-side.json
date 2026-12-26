@@ -1,0 +1,13 @@
+{
+  "id": 22,
+  "name": "Siber Kaşif Astronot Mk-IV",
+  "originalImage": "generated-products/product-22.jpg",
+  "view": "side",
+  "src": "product-angles/product-22-side-v2.jpg",
+  "label": "Ön açı · Temsili",
+  "kind": "concept",
+  "variant": "painted",
+  "prompt": "Use case: product-mockup. The input is the exact identity reference of this same physical collectible. Render a strict FRONTAL view. The camera is directly in front of the astronaut: the entire helmet visor FRONT and the chest panel face the viewer, both shoulder fronts are visible, oxygen backpack is BEHIND the body rather than shown beside it. Keep the SAME bent-leg pose and exact armor details. DO NOT reproduce the reference side profile. Preserve the same painted resin finish, exact sculpt, colors, body proportions, pose, props and pedestal. Keep the full model and all parts in a square image with 10 percent empty margin, dark charcoal seamless studio background, soft key light and subtle purple rim light. No text, logo, watermark, collage or horizontal mirroring.",
+  "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-82f45fa3-652d-4029-96b9-4ac4e2dda211.png",
+  "tool": "built-in image_gen"
+}

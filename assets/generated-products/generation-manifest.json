@@ -1,0 +1,773 @@
+{
+  "manifest": [
+    {
+      "id": 1,
+      "name": "Anime Savaşçısı & Ruh Bıçağı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-43fd3808-7734-45e1-b5a7-f919000bc5d9.png",
+      "image": "generated-products/product-1.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 2,
+      "name": "Siber Samuray: Neon Katana (Ronin 2077)",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-95dac666-5912-43cc-bb1f-d03efe817194.png",
+      "image": "generated-products/product-2.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 3,
+      "name": "Meka Kız Valkyrie (Aegis Wing)",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-59bb11cb-05e4-4699-add3-f867ae96be53.png",
+      "image": "generated-products/product-3.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 4,
+      "name": "Ninja Kunoichi: Gölge Dansı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-0ce48900-2347-4972-9b13-9750abfa7f61.png",
+      "image": "generated-products/product-4.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 5,
+      "name": "Büyücü Cadı & Ruhani Familiar",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-b32e89d5-8fee-42a4-b078-8c0595ff903e.png",
+      "image": "generated-products/product-5.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 6,
+      "name": "Ejderha Süvarisi Anime Prensesi",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-fc342884-7dd1-4e2b-a4fc-94141a3bf690.png",
+      "image": "generated-products/product-6.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 7,
+      "name": "Ruh Avcısı Okçu: Ayışığı İğnesi",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-24f07469-4b28-4758-ab55-143275c06b76.png",
+      "image": "generated-products/product-7.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 8,
+      "name": "Demon Lord: Cehennem Muhafızı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-992d9cda-35b9-43fc-bd7b-38dff339ca75.png",
+      "image": "generated-products/product-8.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 9,
+      "name": "Sibernetik Şarkıcı: Hologram Idol",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-48ff225b-e7f9-4409-9143-fd2ce148a1d8.png",
+      "image": "generated-products/product-9.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 10,
+      "name": "Zaman Bekçisi: Boyutsal Gezgin",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-fc983dcd-c790-42f8-af68-785f70136ee3.png",
+      "image": "generated-products/product-10.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 11,
+      "name": "Modüler Mecha Konsol Standı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-d8596144-4b84-44dc-9758-eed5a2e4c64a.png",
+      "image": "generated-products/product-11.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 12,
+      "name": "Zen Kedi Heykelciği (Origami Geometrik)",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-471c4382-27fe-4d7d-bdeb-9da7c49b20d0.png",
+      "image": "generated-products/product-12.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 13,
+      "name": "Jett - Rüzgar Düellocusu",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-4d89ce18-a293-45b0-8c5a-5e9e93b028c3.png",
+      "image": "generated-products/product-13.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 14,
+      "name": "Siberpunk Mantis Blade Suikastçısı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-01771be4-6494-4a25-b9cd-3773e32eaeac.png",
+      "image": "generated-products/product-14.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 15,
+      "name": "Kratos: Savaş Tanrısı & Leviathan Baltası",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-145dd854-af23-4251-8d0b-6135e234ee32.png",
+      "image": "generated-products/product-15.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 16,
+      "name": "Retro Piksel Mecha Kulaklık Standı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-d2b97049-c985-49f1-98c8-63eacc7d79ff.png",
+      "image": "generated-products/product-16.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 17,
+      "name": "Ruhlar Dünyası Şövalyesi (Bonfire)",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-d9b63236-3b9d-46e8-bbd9-599b3e89e750.png",
+      "image": "generated-products/product-17.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 18,
+      "name": "Apex Robotik Kaşif (Pathfinder)",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-d1cc5efa-99c3-4a96-bca0-0cb01452a1a4.png",
+      "image": "generated-products/product-18.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 19,
+      "name": "Kıyamet Sonrası Çöl Gazisi (Power Armor)",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-567cfe12-1e78-4313-854a-4d9f8ef1bce5.png",
+      "image": "generated-products/product-19.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 20,
+      "name": "Portal Geçidi Companion Cube Saat",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-1905216f-2c8d-4857-9440-fdb00e7d2e9c.png",
+      "image": "generated-products/product-20.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 21,
+      "name": "Kadim Gölge Ejderhası (Lord of Abyss)",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-f56a4bbf-8d1d-4430-99f3-23a0f6e5123b.png",
+      "image": "generated-products/product-21.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 22,
+      "name": "Siber Kaşif Astronot Mk-IV",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-498d38e7-b813-4ef0-86c3-cfb10ec50508.png",
+      "image": "generated-products/product-22.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 23,
+      "name": "Gözcü Mecha Titan Mk-II",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-2bb3b562-bb7f-419c-9a39-960c2dc12290.png",
+      "image": "generated-products/product-23.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 24,
+      "name": "Yıldızlararası Ağır Zırhlı Dreadnought",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-72cbb9e8-b0fb-4637-93ef-e79f17174b53.png",
+      "image": "generated-products/product-24.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 25,
+      "name": "Kozmik Varlık: Nebulae Void Walker",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-b2bdef8e-f1b9-476d-a0fe-c339a33d64fd.png",
+      "image": "generated-products/product-25.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 26,
+      "name": "Buz Ejderhası: Donmuş Zirve Hükümdarı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-f9bab881-cb14-4864-a6cf-2d1a1298e452.png",
+      "image": "generated-products/product-26.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 27,
+      "name": "Siber Kobra Mekanik Avcı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-da3f6604-be32-439d-9509-2903e9799be4.png",
+      "image": "generated-products/product-27.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 28,
+      "name": "Antik Orman Muhafızı: Ağaç Devi (Treant)",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-0a13abb3-c9b9-4573-9849-9e2ea79ce96e.png",
+      "image": "generated-products/product-28.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 29,
+      "name": "Buharlı Cüce Matkap Robotu",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-3fd1a103-3129-4dbb-a90d-134e9009bd41.png",
+      "image": "generated-products/product-29.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 30,
+      "name": "Zaman Gezgini Karadelik Kapsülü",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-91a05f6c-3129-43f5-93e6-082d1e369ed1.png",
+      "image": "generated-products/product-30.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 31,
+      "name": "Karakter Minyatürü: Muhafız Şövalye",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-c38bb81e-329d-48ac-ba01-01e7d2d05b8d.png",
+      "image": "generated-products/product-31.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 32,
+      "name": "Kadim Gözcü: Eldritch Beholder",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-4f8b7703-b3a5-45f3-a451-99b238e1640d.png",
+      "image": "generated-products/product-32.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 33,
+      "name": "Elf Orman Korucusu & Kurt Yoldaşı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-a9a1287d-e89a-4e13-8209-ba22567d585c.png",
+      "image": "generated-products/product-33.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 34,
+      "name": "Cüce Demirci Şampiyonu & Savaş Çekici",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-891a6267-fa98-45b1-83bb-a3582bd65c77.png",
+      "image": "generated-products/product-34.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 35,
+      "name": "Nekromans Zombi Efendisi & Hortlak",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-f7c118da-2f31-4273-b4d6-f82b0618c760.png",
+      "image": "generated-products/product-35.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 36,
+      "name": "Gezgin Tiefling Ozan & Minyatür Arp",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-57e50d49-45a1-4eb6-8a01-cff47e468a14.png",
+      "image": "generated-products/product-36.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 37,
+      "name": "Barbar Ork Savaş Şefi: Kanlı Balta",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-a02a3aaf-5fb3-476e-b016-14962f7aad9b.png",
+      "image": "generated-products/product-37.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 38,
+      "name": "Gölge Hırsızı: Gizli Hançerli Rogue",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-1e45e771-0b4e-4c47-acb4-8a5da478dfe5.png",
+      "image": "generated-products/product-38.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 39,
+      "name": "Gök Gürültüsü Paladini: Kutsal Kalkan",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-3b94e314-9795-4461-a845-812c3216077a.png",
+      "image": "generated-products/product-39.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 40,
+      "name": "Zindan Sandığı Mimic: Dişli Hazine",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-ef0343cf-b956-4afb-a5af-f17c1900d01a.png",
+      "image": "generated-products/product-40.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 41,
+      "name": "Fantastik Kale Harabesi Diorama Tabanı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-64b82cde-af7d-430c-a415-e7449bc1f6c6.png",
+      "image": "generated-products/product-41.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 42,
+      "name": "Kristal Mağarası & Rünik Portal Kaidesi",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-0f5477a3-c5fa-4c90-aa0c-93cf766f8d23.png",
+      "image": "generated-products/product-42.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 43,
+      "name": "Gotik Mezarlık & Kırık Mezar Taşları",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-b9c7921b-963b-4962-832e-e1dccf128867.png",
+      "image": "generated-products/product-43.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 44,
+      "name": "Karasal Lav Kanyonu & Volkanik Kaide",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-96a73e23-03ac-47fa-ba58-281e95a42b19.png",
+      "image": "generated-products/product-44.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 45,
+      "name": "Antik Tapınak Sütunları & Yıkık Kemerler",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-619ccc59-13a2-48df-bb78-59ed8a83182a.png",
+      "image": "generated-products/product-45.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 46,
+      "name": "Siber Şehir Sokak Köşesi & Neon Tabela",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-9918c75f-a61c-4c10-bab5-78174b046066.png",
+      "image": "generated-products/product-46.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 47,
+      "name": "Büyülü Mantar Ormanı & Peri Halkası",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-3de1fab7-bdba-4d43-b5a1-738769bcd13e.png",
+      "image": "generated-products/product-47.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 48,
+      "name": "Korsan Batığı & Mercan Kayalığı Kaidesi",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-60788a7c-a8d7-4de1-8d31-b943b23cf8f8.png",
+      "image": "generated-products/product-48.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 49,
+      "name": "Taktiksel Wargame Barikat Seti",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-8c0344a2-a36d-4d24-af9f-4f540c8e251e.png",
+      "image": "generated-products/product-49.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 50,
+      "name": "Kuzey Buzulu Zirvesi & Kar Kaidesi",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-91dc985d-a08d-4efd-8d1a-01da3bace413.png",
+      "image": "generated-products/product-50.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 51,
+      "name": "Valkyrie Savaş Tanrıçası Portre Büstü",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-90f67455-43ea-48c8-81dd-d02d7e49cf28.png",
+      "image": "generated-products/product-51.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 52,
+      "name": "Düşmüş Şövalye: Kararmış Zırh Büstü",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-c7dc438a-a170-40e0-afad-ae95965669af.png",
+      "image": "generated-products/product-52.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 54,
+      "name": "Medusa: Yılan Saçlı Gorgon Büstü",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-e220122a-d681-49ed-aef8-97f0f14f47f7.png",
+      "image": "generated-products/product-54.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 55,
+      "name": "Marcus Aurelius: Stoacı Filozof Büstü",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-eef37b2c-2203-4bf5-bad5-4578c19bc87c.png",
+      "image": "generated-products/product-55.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 56,
+      "name": "Cyberpunk Geisha: Sayborg Maskesi",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-46570ca2-f16d-4705-ad12-e1ac0d96934f.png",
+      "image": "generated-products/product-56.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 57,
+      "name": "Viking Jarl: Tek Gözlü Odin Büstü",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-46fa1b77-106b-4334-8eff-3a217d65b19a.png",
+      "image": "generated-products/product-57.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 58,
+      "name": "Anubis: Yeraltı Hakimi Çakal Tanrı",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-c1533306-1d83-4762-b6c4-746671dee589.png",
+      "image": "generated-products/product-58.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 59,
+      "name": "Karanlık Lord: Miğferli Nazgûl Heykeli",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-b096a7eb-02e0-475f-ac2d-cee81d52e468.png",
+      "image": "generated-products/product-59.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    },
+    {
+      "id": 60,
+      "name": "Rönesans David: Glitch Yorumu Büstü",
+      "source": "C:\\Users\\Lenovo\\.codex\\generated_images\\01a19922-d508-7110-9b61-e9d3182414b8\\exec-4f9ac64a-6d7c-4923-90f1-10e487786fe8.png",
+      "image": "generated-products/product-60.jpg",
+      "tool": "built-in image_gen",
+      "representative": true
+    }
+  ],
+  "prompts": [
+    {
+      "id": 1,
+      "name": "Anime Savaşçısı & Ruh Bıçağı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Anime SavaÅŸÃ§Ä±sÄ± & Ruh BÄ±Ã§aÄŸÄ±. Product details (Turkish): Dinamik hava sÄ±Ã§rama pozu, rÃ¼zgar efektli saÃ§ telleri ve saydam enerji dalgalarÄ±yla anime vitrin heykeli. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 2,
+      "name": "Siber Samuray: Neon Katana (Ronin 2077)",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Siber Samuray: Neon Katana (Ronin 2077). Product details (Turkish): Dinamik rüzgar efektli pelerin, yarı saydam neon kılıç ve kentsel harabe kaidesiyle 1/8 vitrin heykeli. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 3,
+      "name": "Meka Kız Valkyrie (Aegis Wing)",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Meka KÄ±z Valkyrie (Aegis Wing). Product details (Turkish): GeniÅŸleyen foton kanatlarÄ± ve lazer kalkanÄ±yla anime mecha estetiÄŸini zirveye taÅŸÄ±yan koleksiyon heykeli. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 4,
+      "name": "Ninja Kunoichi: Gölge Dansı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Ninja Kunoichi: GÃ¶lge DansÄ±. Product details (Turkish): Havadaki akrobatik manevrasÄ± ve kumaÅŸ dokulu peleriniyle narin detaylara sahip shinobi heykeli. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 5,
+      "name": "Büyücü Cadı & Ruhani Familiar",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: BÃ¼yÃ¼cÃ¼ CadÄ± & Ruhani Familiar. Product details (Turkish): UÃ§uÅŸan cÃ¼ppe kÄ±vrÄ±mlarÄ±, kadim asa ucu ve saydam reÃ§ineden mistik enerji spiral kaidesi. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 6,
+      "name": "Ejderha Süvarisi Anime Prensesi",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Ejderha SÃ¼varisi Anime Prensesi. Product details (Turkish): SavaÅŸ ejderhasÄ±nÄ±n boynuzuna tÃ¼nemiÅŸ, mÄ±zraklÄ± ve sÃ¼slÃ¼ gÃ¶ÄŸÃ¼s zÄ±rhlÄ± gÃ¶rkemli anime figÃ¼rÃ¼. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 7,
+      "name": "Ruh Avcısı Okçu: Ayışığı İğnesi",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Ruh AvcÄ±sÄ± OkÃ§u: AyÄ±ÅŸÄ±ÄŸÄ± Ä°ÄŸnesi. Product details (Turkish): Maksimum gerilimde duran enerji yayÄ± ve rÃ¼zgarda dalgalanan atkÄ±sÄ±yla yÃ¼ksek dinamizmli heykel. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 8,
+      "name": "Demon Lord: Cehennem Muhafızı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Demon Lord: Cehennem MuhafÄ±zÄ±. Product details (Turkish): Dev boynuzlarÄ±, alevli kanat iskeleti ve kas anatomisiyle karanlÄ±k fantezi anime patron heykeli. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 9,
+      "name": "Sibernetik Şarkıcı: Hologram Idol",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Sibernetik ÅarkÄ±cÄ±: Hologram Idol. Product details (Turkish): IÅŸÄ±k geÃ§iren yarÄ± saydam Ã§ift at kuyruÄŸu saÃ§Ä± ve siber kulaklÄ±k tasarÄ±mÄ±yla fÃ¼tÃ¼ristik idol heykeli. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 10,
+      "name": "Zaman Bekçisi: Boyutsal Gezgin",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Zaman BekÃ§isi: Boyutsal Gezgin. Product details (Turkish): Zaman kumlarÄ±nÄ± bÃ¼ken pelerini ve arkasÄ±ndaki devasa ÅŸeffaf mekanik diÅŸlilerle bÃ¼yÃ¼leyici bir kompozisyon. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 11,
+      "name": "Modüler Mecha Konsol Standı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Modüler Mecha Konsol Standı. Product details (Turkish): Oyun kolları ve kulaklıklar için endüstriyel mecha zırh tasarımlı dayanıklı masaüstü standı. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 12,
+      "name": "Zen Kedi Heykelciği (Origami Geometrik)",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Zen Kedi Heykelciği (Origami Geometrik). Product details (Turkish): Düşük poligonlu modern heykel formunda, pürüzsüz yüzey bitişli estetik çalışma masası refakatçisi. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 13,
+      "name": "Jett - Rüzgar Düellocusu",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Jett - Rüzgar Düellocusu. Product details (Turkish): Hafif zırhı, havada asılı kunaileri ve akrobatik sıçrayışıyla taktiksel FPS rüzgar ajanı. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 14,
+      "name": "Siberpunk Mantis Blade Suikastçısı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Siberpunk Mantis Blade SuikastÃ§Ä±sÄ±. Product details (Turkish): Ã–n kollarÄ±ndan aÃ§Ä±lan hidrolik bÄ±Ã§aklarÄ± ve sibernetik omurga Ä±ÅŸÄ±klarÄ±yla distopik ÅŸehir avcÄ±sÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 15,
+      "name": "Kratos: Savaş Tanrısı & Leviathan Baltası",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Kratos: SavaÅŸ TanrÄ±sÄ± & Leviathan BaltasÄ±. Product details (Turkish): Yunan ve Ä°skandinav motifleriyle iÅŸlenmiÅŸ deri zÄ±rh dokusu, Ã¶fkeli yÃ¼z ifadesi ve Leviathan baltasÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 16,
+      "name": "Retro Piksel Mecha Kulaklık Standı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Retro Piksel Mecha KulaklÄ±k StandÄ±. Product details (Turkish): Oyuncu masalarÄ± iÃ§in tasarlanmÄ±ÅŸ, kulaklÄ±k pedlerine baskÄ± yapmayan ergonomik fÃ¼tÃ¼rist robot standÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 17,
+      "name": "Ruhlar Dünyası Şövalyesi (Bonfire)",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Ruhlar DÃ¼nyasÄ± ÅÃ¶valyesi (Bonfire). Product details (Turkish): AteÅŸ baÅŸÄ±nda dinlenen, kÄ±rÄ±k kÄ±lÄ±cÄ±nÄ± topraÄŸa saplamÄ±ÅŸ hÃ¼zÃ¼nlÃ¼ ve detaylÄ± souls-like ÅŸÃ¶valyesi. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 18,
+      "name": "Apex Robotik Kaşif (Pathfinder)",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Apex Robotik KaÅŸif (Pathfinder). Product details (Turkish): Dost canlÄ±sÄ± robotik gÃ¶zlemci; gÃ¶ÄŸÃ¼s monitÃ¶rÃ¼, halat atÄ±cÄ± mekanizmasÄ± ve esnek eklem tasarÄ±mlarÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 19,
+      "name": "Kıyamet Sonrası Çöl Gazisi (Power Armor)",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: KÄ±yamet SonrasÄ± Ã‡Ã¶l Gazisi (Power Armor). Product details (Turkish): NÃ¼kleer serpinti zÄ±rhÄ±, paslanmÄ±ÅŸ hidrolik borularÄ± ve T-60 esintili kask tasarÄ±mÄ±yla dev masaÃ¼stÃ¼ zÄ±rhÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 20,
+      "name": "Portal Geçidi Companion Cube Saat",
+      "prompt": "Use case: product-mockup. Square ecommerce studio product photograph-style render of a 3D-printed Portal Companion Cube DESK CLOCK. A gray laboratory cube with bevelled white corner panels and embossed small pink hearts. CRITICAL: the front central circular panel is a real clearly visible ANALOG CLOCK DIAL with hour and minute hands and twelve hour tick marks; the clock functionality MUST be unmistakable. Pink heart motifs on the side panels, not covering the front clock face. Entire cube on desk centered in frame, three-quarter view showing clock dial on front and heart on right side, dark charcoal studio background, painted resin texture, soft key light and subtle purple rim light. No brand logos, watermark or promotional text. One object, no collage."
+    },
+    {
+      "id": 21,
+      "name": "Kadim Gölge Ejderhası (Lord of Abyss)",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Kadim Gölge Ejderhası (Lord of Abyss). Product details (Turkish): Devasa kanat açıklığı ve narin göğüs pullarıyla 8K Tough reçineden üretilmiş koleksiyon heykeli. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 22,
+      "name": "Siber Kaşif Astronot Mk-IV",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Siber Kaşif Astronot Mk-IV. Product details (Turkish): Yarı saydam vizör detayı ve oksijen tankı kablolamasıyla cyberpunk temalı masaüstü heykeli. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 23,
+      "name": "Gözcü Mecha Titan Mk-II",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Gözcü Mecha Titan Mk-II. Product details (Turkish): Hidrolik eklem detayları, omuz füze bataryaları ve ağır makineli tüfek mekanizmasıyla endüstriyel mecha heykeli. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 24,
+      "name": "Yıldızlararası Ağır Zırhlı Dreadnought",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: YÄ±ldÄ±zlararasÄ± AÄŸÄ±r ZÄ±rhlÄ± Dreadnought. Product details (Turkish): Gezegen fetihlerinde Ã¶n saflarda yer alan, gotik roket bacalarÄ±yla donatÄ±lmÄ±ÅŸ yÃ¼rÃ¼yen kale. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 25,
+      "name": "Kozmik Varlık: Nebulae Void Walker",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Kozmik VarlÄ±k: Nebulae Void Walker. Product details (Turkish): GÃ¶vdesinde yÄ±ldÄ±z bulutsularÄ± barÄ±ndÄ±ran, Ä±ÅŸÄ±k geÃ§iren mor-mavi saydam reÃ§ineden soyut bilim kurgu varlÄ±ÄŸÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 26,
+      "name": "Buz Ejderhası: Donmuş Zirve Hükümdarı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Buz EjderhasÄ±: DonmuÅŸ Zirve HÃ¼kÃ¼mdarÄ±. Product details (Turkish): Åeffaf sivri buz sÄ±rt dikenleri, narin kanat zarlarÄ± ve dondurucu nefes pÃ¼skÃ¼rtme efekti. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 27,
+      "name": "Siber Kobra Mekanik Avcı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Siber Kobra Mekanik AvcÄ±. Product details (Turkish): SegmanlÄ± zÄ±rh plakalarÄ± ve zehir enjektÃ¶r diÅŸleriyle masaÃ¼stÃ¼ bilim kurgu sibernetik yÄ±lan heykeli. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 28,
+      "name": "Antik Orman Muhafızı: Ağaç Devi (Treant)",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Antik Orman MuhafÄ±zÄ±: AÄŸaÃ§ Devi (Treant). Product details (Turkish): AsÄ±rlÄ±k meÅŸe kabuÄŸu dokularÄ±, minik mantar kolonileri ve sÄ±rtÄ±nda kuÅŸ yuvasÄ± barÄ±ndÄ±ran bilge orman titanÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 29,
+      "name": "Buharlı Cüce Matkap Robotu",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: BuharlÄ± CÃ¼ce Matkap Robotu. Product details (Turkish): BasÄ±nÃ§ gÃ¶stergeleri, pirinÃ§ borularÄ± ve devasa kÃ¶mÃ¼r kazanlÄ± robotuyla maden derinliklerinin efendisi. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 30,
+      "name": "Zaman Gezgini Karadelik Kapsülü",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Zaman Gezgini Karadelik KapsÃ¼lÃ¼. Product details (Turkish): IÅŸÄ±ÄŸÄ± bÃ¼ken kÃ¼tleÃ§ekim halkalarÄ± ve merkezindeki asÄ±lÄ± fÃ¼zyon Ã§ekirdeÄŸiyle bÃ¼yÃ¼leyici masaÃ¼stÃ¼ objesi. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 31,
+      "name": "Karakter Minyatürü: Muhafız Şövalye",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Karakter Minyatürü: Muhafız Şövalye. Product details (Turkish): D&D, Pathfinder ve masaüstü wargame uyumlu; kalkan arması ve pelerin kıvrımları mikron düzeyinde net. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 32,
+      "name": "Kadim Gözcü: Eldritch Beholder",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Kadim Gözcü: Eldritch Beholder. Product details (Turkish): D&D ve TTRPG patron savaşları için 10 adet esnek göz sapı, narin dişler ve dokunaç detaylı devasa küre minyatürü. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 33,
+      "name": "Elf Orman Korucusu & Kurt Yoldaşı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Elf Orman Korucusu & Kurt YoldaÅŸÄ±. Product details (Turkish): AÄŸaÃ§ kabuÄŸu desenli zÄ±rh, gergin yay ve yanÄ±nda kÃ¼kreyen kurduyla orman muhafÄ±zÄ± ikilisi. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 34,
+      "name": "Cüce Demirci Şampiyonu & Savaş Çekici",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: CÃ¼ce Demirci Åampiyonu & SavaÅŸ Ã‡ekici. Product details (Turkish): RÃ¼nik savaÅŸ Ã§ekici, fÄ±Ã§Ä± bira matarasÄ± ve yere kadar uzanan Ã¶rgÃ¼lÃ¼ sakalÄ±yla kaya gibi saÄŸlam cÃ¼ce savaÅŸÃ§Ä±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 35,
+      "name": "Nekromans Zombi Efendisi & Hortlak",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Nekromans Zombi Efendisi & Hortlak. Product details (Turkish): KaranlÄ±k bÃ¼yÃ¼ ritÃ¼eli pozunda kemik asasÄ±nÄ± kaldÄ±ran, yÄ±rtÄ±k cÃ¼ppeli dehÅŸetengiz Ã¶lÃ¼ Ã§aÄŸÄ±ran. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 36,
+      "name": "Gezgin Tiefling Ozan & Minyatür Arp",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Gezgin Tiefling Ozan & MinyatÃ¼r Arp. Product details (Turkish): KÄ±vrÄ±k boynuzlarÄ±, ipek pelerini ve melodik altÄ±n arpÄ±yla zindan partilerini coÅŸturan ozan minyatÃ¼rÃ¼. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 37,
+      "name": "Barbar Ork Savaş Şefi: Kanlı Balta",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Barbar Ork Savaş Şefi: Kanlı Balta. Product details (Turkish): Kafatası omuzlukları, diş kolyesi ve çift elli devasa savaş baltasıyla savaş meydanının kabusu. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 38,
+      "name": "Gölge Hırsızı: Gizli Hançerli Rogue",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: GÃ¶lge HÄ±rsÄ±zÄ±: Gizli HanÃ§erli Rogue. Product details (Turkish): Gotik taÅŸ korkuluktan sessizce atlayan, kukuletalÄ± ve zehirli Ã§ift hanÃ§erli usta suikastÃ§Ä±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 39,
+      "name": "Gök Gürültüsü Paladini: Kutsal Kalkan",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: GÃ¶k GÃ¼rÃ¼ltÃ¼sÃ¼ Paladini: Kutsal Kalkan. Product details (Turkish): Plaka zÄ±rhÄ± parlayan, ÅŸimÅŸek amblemli kalkanÄ± ve gÃ¶ÄŸe kalkÄ±k kutsal kÄ±lÄ±cÄ±yla adalet savaÅŸÃ§Ä±sÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 40,
+      "name": "Zindan Sandığı Mimic: Dişli Hazine",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Zindan SandÄ±ÄŸÄ± Mimic: DiÅŸli Hazine. Product details (Turkish): Masum bir hazine sandÄ±ÄŸÄ± gibi gÃ¶rÃ¼nen ama kapaÄŸÄ± aÃ§Ä±ldÄ±ÄŸÄ±nda dev diÅŸleri ve dili fÄ±rlayan klasik canavar. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 41,
+      "name": "Fantastik Kale Harabesi Diorama Tabanı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Fantastik Kale Harabesi Diorama TabanÄ±. Product details (Turkish): Gotik kemerler, taÅŸ zemin dokusu ve minyatÃ¼rler iÃ§in mÄ±knatÄ±s yuvalarÄ± iÃ§eren modÃ¼ler sergileme kaidesi. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 42,
+      "name": "Kristal Mağarası & Rünik Portal Kaidesi",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Kristal Mağarası & Rünik Portal Kaidesi. Product details (Turkish): Yarı saydam mor kristal sütunlar, antik rün taşları ve figür sergilemek için entegre LED ışık yuvası. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 43,
+      "name": "Gotik Mezarlık & Kırık Mezar Taşları",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Gotik MezarlÄ±k & KÄ±rÄ±k Mezar TaÅŸlarÄ±. Product details (Turkish): Yosun tutmuÅŸ gotik yazÄ±tlar, kÄ±rÄ±k melek heykelleri ve aÃ§Ä±k lahit kapaÄŸÄ±yla Ã¼rpertici sergileme seti. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 44,
+      "name": "Karasal Lav Kanyonu & Volkanik Kaide",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Karasal Lav Kanyonu & Volkanik Kaide. Product details (Turkish): Derin bazalt çatlakları arasından parlayan yarı saydam reçine lav nehirleri ve yanık kaya dokusu. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 45,
+      "name": "Antik Tapınak Sütunları & Yıkık Kemerler",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Antik TapÄ±nak SÃ¼tunlarÄ± & YÄ±kÄ±k Kemerler. Product details (Turkish): Eski Yunan ve Roma tarzÄ± mermer dokulu yivli sÃ¼tunlar; minyatÃ¼r fotoÄŸrafÃ§Ä±lÄ±ÄŸÄ± iÃ§in ideal arkaplan. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 46,
+      "name": "Siber Şehir Sokak Köşesi & Neon Tabela",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Siber Åehir Sokak KÃ¶ÅŸesi & Neon Tabela. Product details (Turkish): Mazgallar, kablo demetleri, havalandÄ±rma fanÄ± ve holografik neon tabelalarla fÃ¼tÃ¼ristik sokak tabanÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 47,
+      "name": "Büyülü Mantar Ormanı & Peri Halkası",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: BÃ¼yÃ¼lÃ¼ Mantar OrmanÄ± & Peri HalkasÄ±. Product details (Turkish): KaranlÄ±kta parlayan yarÄ± saydam mantarlar, sarmal aÄŸaÃ§ kÃ¶kleri ve mistik minyatÃ¼r sergileme alanÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 48,
+      "name": "Korsan Batığı & Mercan Kayalığı Kaidesi",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Korsan BatÄ±ÄŸÄ± & Mercan KayalÄ±ÄŸÄ± Kaidesi. Product details (Turkish): Deniz dibinde kuma batmÄ±ÅŸ ahÅŸap gÃ¼verte kalÄ±ntÄ±larÄ±, Ã§apa zinciri ve mercan dokulu resif kaidesi. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 49,
+      "name": "Taktiksel Wargame Barikat Seti",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Taktiksel Wargame Barikat Seti. Product details (Turkish): MasaÃ¼stÃ¼ savaÅŸ oyunlarÄ± iÃ§in kurÅŸun delikleriyle dolu Ã§elik plakalar ve gerÃ§ekÃ§i kumaÅŸ dokulu kum torbalarÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 50,
+      "name": "Kuzey Buzulu Zirvesi & Kar Kaidesi",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Kuzey Buzulu Zirvesi & Kar Kaidesi. Product details (Turkish): Åeffaf buzul Ã§atlaklarÄ± ve rÃ¼zgarÄ±n ÅŸekillendirdiÄŸi donmuÅŸ kar tepeleriyle nefes kesici kutup tabanÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 51,
+      "name": "Valkyrie Savaş Tanrıçası Portre Büstü",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Valkyrie SavaÅŸ TanrÄ±Ã§asÄ± Portre BÃ¼stÃ¼. Product details (Turkish): YÃ¼ksek Ã§Ã¶zÃ¼nÃ¼rlÃ¼klÃ¼ yÃ¼z anatomisi, miÄŸfer sÃ¼slemeleri ve gÃ¶lgelendirmeye mÃ¼kemmel zemin sunan astar. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 52,
+      "name": "Düşmüş Şövalye: Kararmış Zırh Büstü",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Düşmüş Şövalye: Kararmış Zırh Büstü. Product details (Turkish): Yıpranmış gotik miğfer, zincir zırh dokusu ve derin savaş izleriyle boyamaya hazır 1/4 koleksiyonel büst. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 54,
+      "name": "Medusa: Yılan Saçlı Gorgon Büstü",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Medusa: Yılan Saçlı Gorgon Büstü. Product details (Turkish): Gözlerindeki trajik ifade, yılan pullarının mikron netliği ve antik mermer kaidesiyle heykel şaheseri. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 55,
+      "name": "Marcus Aurelius: Stoacı Filozof Büstü",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Marcus Aurelius: StoacÄ± Filozof BÃ¼stÃ¼. Product details (Turkish): Karakteristik kÄ±vÄ±rcÄ±k sakal bukleleri, togasÄ±nÄ±n derin kÄ±vrÄ±mlarÄ± ve bilge bakÄ±ÅŸÄ±yla klasik Roma portresi. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 56,
+      "name": "Cyberpunk Geisha: Sayborg Maskesi",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Cyberpunk Geisha: Sayborg Maskesi. Product details (Turkish): AÃ§Ä±lan yÃ¼z maskesinin altÄ±ndaki altÄ±n kaplama mikro devreler ve geleneksel saÃ§ tokalarÄ±yla siber sanat. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 57,
+      "name": "Viking Jarl: Tek Gözlü Odin Büstü",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Viking Jarl: Tek GÃ¶zlÃ¼ Odin BÃ¼stÃ¼. Product details (Turkish): GÃ¶z bandÄ±, rÃ¼n iÅŸlemeli kÃ¼rk pelerini ve omzuna tÃ¼nemiÅŸ kuzgunuyla Ä°skandinav bilgelik tanrÄ±sÄ±. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 58,
+      "name": "Anubis: Yeraltı Hakimi Çakal Tanrı",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: Anubis: Yeraltı Hakimi Çakal Tanrı. Product details (Turkish): Sivri çakal kulakları, Nemes başlığı ve göğsündeki yaşam anahtarı (Ankh) ile görkemli Mısır tanrısı heykeli. Show exactly this product, entire object and its whole base centered with generous 10 percent clear margins on ALL sides. Never crop weapons, wings, horns or pedestal. Three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. Match a premium cohesive dark collectible catalog aesthetic. For busts show only bust and pedestal; for diorama terrain show terrain only; for stand show a functional industrial mecha-inspired holder with a game controller as demonstration; for origami cat show distinctly faceted low-poly geometry. For Jett show recognizable white-haired Valorant wind duelist in blue sleeveless outfit, flying kunai and wind effects. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 59,
+      "name": "Karanlık Lord: Miğferli Nazgûl Heykeli",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: KaranlÄ±k Lord: MiÄŸferli NazgÃ»l Heykeli. Product details (Turkish): YÃ¼zÃ¼ gÃ¶rÃ¼nmeyen dipsiz siyah kukuletasÄ± ve sivri dikenli demir tacÄ±yla tÃ¼yler Ã¼rperten fantezi bÃ¼stÃ¼. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    },
+    {
+      "id": 60,
+      "name": "Rönesans David: Glitch Yorumu Büstü",
+      "prompt": "Use case: product-mockup. Square ecommerce studio photograph-style concept render of a finely detailed 3D-printed collectible resin miniature or model. Subject: RÃ¶nesans David: Glitch Yorumu BÃ¼stÃ¼. Product details (Turkish): Michelangelo'nun David heykelinin bir yarÄ±sÄ± klasik mermer, diÄŸer yarÄ±sÄ± dijital poligon kÄ±rÄ±lmalÄ± Ã§aÄŸdaÅŸ fÃ¼zyon. Show exactly this product, entire object and base centered with generous margins, three-quarter view, realistic painted resin surface, dark charcoal studio background, soft studio key light and subtle purple rim light. For busts show only bust and pedestal; for diorama terrain show terrain only. No text, lettering, logos, watermark or collage."
+    }
+  ]
+}

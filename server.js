@@ -677,6 +677,151 @@ const server = http.createServer(async (req, res) => {
     }
   }
 
+  // 6.1 VERİTABANI GÜVENLİ İÇE AKTARIM (Admin-only Idempotent Snapshot Import)
+  if (pathname === '/api/database/import' && method === 'POST') {
+    if (!requireAdmin(req, res)) return;
+    try {
+      const payload = await parseBody(req);
+      const users = Array.isArray(payload.users) ? payload.users : [];
+      const orders = Array.isArray(payload.orders) ? payload.orders : [];
+      const reviews = Array.isArray(payload.reviews) ? payload.reviews : [];
+      const stockMovements = Array.isArray(payload.stock_movements) ? payload.stock_movements : [];
+      const figureStocks = Array.isArray(payload.figure_stocks) ? payload.figure_stocks : [];
+
+      const imported = { users: 0, orders: 0, reviews: 0, stock_movements: 0, figure_stocks: 0 };
+      const userIdMap = new Map();
+
+      db.db.exec('BEGIN IMMEDIATE');
+      try {
+        const findUserByEmail = db.db.prepare('SELECT id FROM users WHERE LOWER(email) = LOWER(?)');
+        const insertUser = db.db.prepare(`
+          INSERT INTO users (name, email, password, role, interest, created_at)
+          VALUES (?, ?, ?, ?, ?, COALESCE(?, CURRENT_TIMESTAMP))
+        `);
+
+        for (const u of users) {
+          if (!u || !u.email || !u.name || !u.password) continue;
+          const existing = findUserByEmail.get(u.email);
+          if (existing) {
+            if (u.id != null) userIdMap.set(Number(u.id), Number(existing.id));
+            continue;
+          }
+          const resIns = insertUser.run(
+            u.name,
+            u.email,
+            u.password,
+            u.role === 'admin' ? 'admin' : 'customer',
+            u.interest || null,
+            u.created_at || null
+          );
+          if (u.id != null) userIdMap.set(Number(u.id), Number(resIns.lastInsertRowid));
+          imported.users++;
+        }
+
+        const findOrderByCode = db.db.prepare('SELECT id FROM orders WHERE order_code = ?');
+        const insertOrder = db.db.prepare(`
+          INSERT INTO orders (
+            order_code, user_id, customer_name, item_name, specs, total_price,
+            current_stage_index, assigned_printer, resin_type, eta, qc_status,
+            items_json, coupon_code, discount_amount, created_at, updated_at
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, COALESCE(?, CURRENT_TIMESTAMP), COALESCE(?, CURRENT_TIMESTAMP))
+        `);
+
+        for (const o of orders) {
+          if (!o || !o.order_code || findOrderByCode.get(o.order_code)) continue;
+          const mappedUserId = o.user_id != null && userIdMap.has(Number(o.user_id))
+            ? userIdMap.get(Number(o.user_id))
+            : null;
+          insertOrder.run(
+            o.order_code,
+            mappedUserId,
+            o.customer_name || 'Müşteri',
+            o.item_name || 'Özel Figür',
+            o.specs || '',
+            Number(o.total_price) || 0,
+            Number(o.current_stage_index) || 1,
+            o.assigned_printer || null,
+            o.resin_type || null,
+            o.eta || null,
+            o.qc_status || null,
+            o.items_json || null,
+            o.coupon_code || null,
+            Number(o.discount_amount) || 0,
+            o.created_at || null,
+            o.updated_at || null
+          );
+          imported.orders++;
+        }
+
+        const findReview = db.db.prepare('SELECT id FROM reviews WHERE figure_id = ? AND author_name = ? AND comment = ?');
+        const insertReview = db.db.prepare(`
+          INSERT INTO reviews (
+            figure_id, user_id, author_name, rating, comment, photos_json,
+            verified_purchase, created_at, updated_at
+          ) VALUES (?, ?, ?, ?, ?, COALESCE(?, '[]'), ?, COALESCE(?, CURRENT_TIMESTAMP), COALESCE(?, CURRENT_TIMESTAMP))
+        `);
+
+        for (const r of reviews) {
+          if (!r || !r.figure_id || !r.author_name || !r.comment) continue;
+          if (findReview.get(r.figure_id, r.author_name, r.comment)) continue;
+          const mappedUserId = r.user_id != null && userIdMap.has(Number(r.user_id))
+            ? userIdMap.get(Number(r.user_id))
+            : null;
+          insertReview.run(
+            Number(r.figure_id),
+            mappedUserId,
+            r.author_name,
+            Number(r.rating) || 5,
+            r.comment,
+            r.photos_json || '[]',
+            Number(r.verified_purchase) ? 1 : 0,
+            r.created_at || null,
+            r.updated_at || null
+          );
+          imported.reviews++;
+        }
+
+        const findMovement = db.db.prepare('SELECT id FROM stock_movements WHERE figure_id = ? AND delta = ? AND reason = ? AND created_at = ?');
+        const insertMovement = db.db.prepare(`
+          INSERT INTO stock_movements (figure_id, delta, previous_qty, new_qty, reason, note, actor, created_at)
+          VALUES (?, ?, ?, ?, ?, ?, ?, COALESCE(?, CURRENT_TIMESTAMP))
+        `);
+
+        for (const m of stockMovements) {
+          if (!m || !m.figure_id || m.delta == null || !m.reason) continue;
+          if (m.created_at && findMovement.get(m.figure_id, m.delta, m.reason, m.created_at)) continue;
+          insertMovement.run(
+            Number(m.figure_id),
+            Number(m.delta),
+            Number(m.previous_qty) || 0,
+            Number(m.new_qty) || 0,
+            m.reason,
+            m.note || '',
+            m.actor || 'Admin',
+            m.created_at || null
+          );
+          imported.stock_movements++;
+        }
+
+        const updateFigureStock = db.db.prepare('UPDATE figures SET stock_qty = ?, min_stock_threshold = ? WHERE id = ?');
+        for (const fsRow of figureStocks) {
+          if (!fsRow || !fsRow.id || fsRow.stock_qty == null) continue;
+          updateFigureStock.run(Number(fsRow.stock_qty), Number(fsRow.min_stock_threshold) || 3, Number(fsRow.id));
+          imported.figure_stocks++;
+        }
+
+        db.db.exec('COMMIT');
+      } catch (innerErr) {
+        db.db.exec('ROLLBACK');
+        throw innerErr;
+      }
+
+      return sendJSON(res, 200, { success: true, imported });
+    } catch (e) {
+      return sendJSON(res, 400, { success: false, error: e.message });
+    }
+  }
+
   // ==========================================================================
   // STATİK DOSYA SUNUCUSU (Static File Serving)
   // ==========================================================================
